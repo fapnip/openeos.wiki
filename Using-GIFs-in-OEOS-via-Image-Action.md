@@ -12,17 +12,17 @@ To create a link to a non JPEG in EOS:
 
    For example:
 
-   `https://i.ibb.co/9tCcvRq/cindymello-029.jpg`
+   `https://i.ibb.co/t2SWK3q/img1.gif`
 
    Becomes:
 
-   `https%3A%2F%2Fi.ibb.co%2F9tCcvRq%2Fcindymello-029.jpg`
+   `https%3A%2F%2Fi.ibb.co%2Ft2SWK3q%2Fimg1.gif`
 
 4. Append that link to the file:placeholder.jpg locator in your Image action, along with some special sauce.
 
    The locator should now look like:
 
-   `file:placeholder.jpg+(|oeos:https%3A%2F%2Fi.ibb.co%2F9tCcvRq%2Fcindymello-029.jpg)`
+   `file:placeholder.jpg+(|oeos:https%3A%2F%2Fi.ibb.co%2Ft2SWK3q%2Fimg1.gif)`
 
    Note that the URL encoded link is wrapped by `+(|oeos:` and `)`
 
@@ -30,13 +30,13 @@ If you'd like to create a list of image links that OEOS will randomly select fro
 
 For example:
 
-`["https://i.ibb.co/RpCr1NW/3qzl-s.jpg","https%3A%2F%2Fi.ibb.co%2F9tCcvRq%2Fcindymello-029.jpg"]`
+`["https://i.ibb.co/t2SWK3q/img1.gif","https://i.ibb.co/5hRf3fT/tenor.gif"]`
 
 Would become:
 
-`%5B%22https%3A%2F%2Fi.ibb.co%2FRpCr1NW%2F3qzl-s.jpg%22%2C%22https%253A%252F%252Fi.ibb.co%252F9tCcvRq%252Fcindymello-029.jpg%22%5D`
+`%5B%22https%3A%2F%2Fi.ibb.co%2Ft2SWK3q%2Fimg1.gif%22%2C%22https%3A%2F%2Fi.ibb.co%2F5hRf3fT%2Ftenor.gif%22%5D`
 
 And then finally:
 
-`file:placeholder.jpg+(|oeos:%5B%22https%3A%2F%2Fi.ibb.co%2FRpCr1NW%2F3qzl-s.jpg%22%2C%22https%253A%252F%252Fi.ibb.co%252F9tCcvRq%252Fcindymello-029.jpg%22%5D)`
+`file:placeholder.jpg+(|oeos:%5B%22https%3A%2F%2Fi.ibb.co%2Ft2SWK3q%2Fimg1.gif%22%2C%22https%3A%2F%2Fi.ibb.co%2F5hRf3fT%2Ftenor.gif%22%5D)`
       
