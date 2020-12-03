@@ -48,7 +48,7 @@ setTimeout(function(){someChoices.get(3).visible(true)}, 2000)
 ### options
 Required. An array of Option objects
 
-### onComplete(selectedOption)
+### onComplete
 Optional callback function.
 Called after an option that does not have its 'keep' property set has been selected, or choice has been cancelled by a page change or other operation.
 
