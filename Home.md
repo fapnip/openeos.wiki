@@ -9,3 +9,9 @@ To play your EOS teases on OEOS, for now you can use the preview player:
 (The URL of the OEOS player will change when/if it gets a permanent home.)
 
 OpenEOS, and this Wiki, are currently under heavy development.  Expect changes.
+
+**If you'd like to see development of OEOS continue, show your support by:**
+
+* Writing teases that use it and letting fapnip know about it at Milovana.com.
+* Contributing bug reports and/or features in the issues.
+* Contributing code to the project via pull requests.
