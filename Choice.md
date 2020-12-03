@@ -66,9 +66,7 @@ Return a option object for the given index.
 Throws an exception if index is out of range.
 
 ### active([boolean])
-If no argument passed, will return if the choice is active or not.
-
-If an argument is passed, will set the choice active/inactive.
+Get or set if choice is active
 
 ### cancel()
 Will cancel the choice, just like if the page changed.
