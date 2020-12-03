@@ -8,7 +8,7 @@ To create a link to a non JPEG in EOS:
 
 2. Now, add an Image action to your tease and select that placeholder.jpg file.
 
-3. [URL encode](https://meyerweb.com/eric/tools/dencoder/) the link to your imgbb.com image.   
+3. [URL encode](https://meyerweb.com/eric/tools/dencoder/) the direct link to your imgbb.com image.   
 
    For example:
 
