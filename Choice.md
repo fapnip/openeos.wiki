@@ -103,3 +103,9 @@ Get or set if the option should complete the choice action or not
 
 ### color([string])
 Get or set the option's color
+
+### index()
+Return the option's index
+
+### parent()
+Return the Choice instance for this option
