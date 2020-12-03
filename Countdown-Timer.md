@@ -23,9 +23,9 @@ If number, number of ms to wait.  If string, '1s' = 1 second, '1m' one minute, e
 Optional string.  Default 'normal'
 
 Options:
-**normal** - Animated countdown timer is displayed while timer is counting down
-**secret** - Animated spinner is displayed while timer is counting down
-**hidden** - Nothing is displayed while timer is counting down
+* **normal** - Animated countdown timer is displayed while timer is counting down
+* **secret** - Animated spinner is displayed while timer is counting down
+* **hidden** - Nothing is displayed while timer is counting down
 
 ### onTimeout
 Optional Function. Called when timer loop is complete.
