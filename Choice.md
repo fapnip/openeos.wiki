@@ -1,4 +1,4 @@
-**Create a list of options for selection**
+**Create and display a list of options for selection**
 
 Example:
 ```
