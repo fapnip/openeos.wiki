@@ -2,7 +2,7 @@ The EOS editor on milovana.com only supports uploading JPEG images and MP3 files
 
 To use GIF, WEBP, or any other image format, you'll need to upload them to https://imgbb.com/ and then link them by hand in an EOS Image Action's locator string.
 
-To create a link to a non JPEG in EOS:
+**To create a link to a non JPEG in EOS:**
 
 1. Upload a simple placeholder.jpg to EOS' file area. Can be an image of anything and named anything.
 
@@ -39,5 +39,7 @@ Would become:
 And then finally:
 
 `file:placeholder.jpg+(|oeos:%5B%22https%3A%2F%2Fi.ibb.co%2Ft2SWK3q%2Fimg1.gif%22%2C%22https%3A%2F%2Fi.ibb.co%2F5hRf3fT%2Ftenor.gif%22%5D)`
+
+**Note:**
 
 These Image Actions should be backwards compatible with EOS.  If the tease is played in EOS, the placeholder.jpg will display.  If played in OEOS, the gif will display.
