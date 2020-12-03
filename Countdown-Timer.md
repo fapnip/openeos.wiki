@@ -79,3 +79,7 @@ To make an EOS Timer Action loop for a given number of times in OEOS:
   Or to loop 3 times:
 
   `// oeos-timer-loops-3`
+
+  Or to loop by expression:
+
+  `// oeos-timer-loops-<eval>myGlobalLoopCountFunction()</eval>`
