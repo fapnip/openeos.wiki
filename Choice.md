@@ -38,7 +38,7 @@ var someChoices = new Choice({
   ],
 })
 // Show "Turn me on" button (index #3) after 2 seconds
-setTimeout(function(){someChoices.visible(3, true)}, 2000)
+setTimeout(function(){someChoices.get(3).visible(true)}, 2000)
 ```
 
 # Choice 
