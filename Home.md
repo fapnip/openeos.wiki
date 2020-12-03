@@ -12,6 +12,6 @@ OpenEOS, and this Wiki, are currently under heavy development.  Expect changes.
 
 **If you'd like to see development of OEOS continue, show your support by:**
 
-* Writing teases that use it and letting fapnip know about it at Milovana.com.
+* Writing teases that use it and [letting fapnip know about it at Milovana.com](https://milovana.com/forum/viewtopic.php?f=2&t=23533).
 * Contributing bug reports and/or feature requests in the issues area.
 * Contributing code to the project via pull requests.
