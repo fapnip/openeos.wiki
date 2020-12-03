@@ -39,4 +39,5 @@ Would become:
 And then finally:
 
 `file:placeholder.jpg+(|oeos:%5B%22https%3A%2F%2Fi.ibb.co%2Ft2SWK3q%2Fimg1.gif%22%2C%22https%3A%2F%2Fi.ibb.co%2F5hRf3fT%2Ftenor.gif%22%5D)`
-      
+
+These Image Actions should be backwards compatible with EOS.  If the tease is played in EOS, the placeholder.jpg will display.  If played in OEOS, the gif will display.
