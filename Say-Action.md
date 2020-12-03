@@ -48,6 +48,9 @@ Required Function. (Optional if instant)  Called when say action has timed out, 
 ### color
 Optional String.  HTML background color of bubble.
 
+### align
+Optional String.  'left', 'center', 'right'.  Default: 'center'
+
 ## Instance Methods
 
 ### label([string])
