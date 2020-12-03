@@ -1,4 +1,4 @@
-** Create and display a Countdown Timer **
+**Create and display a Countdown Timer**
 
 Example:
 ```
