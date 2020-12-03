@@ -26,7 +26,7 @@ To create a link to a non JPEG in EOS:
 
    Note that the URL encoded link is wrapped by `+(|oeos:` and `)`
 
-If you'd like to create a list of image links that OEOS will randomly select from, you need to put the links in a JSON array, then URL encode that.:
+If you'd like to create a list of image links that OEOS will randomly select from, you need to put the links in a JSON array, then URL encode that.
 
 For example:
 
