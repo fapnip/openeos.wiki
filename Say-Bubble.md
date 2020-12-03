@@ -31,9 +31,9 @@ Required String.  HTML (xss filtered) to display in the bubble.
 Optional string.  Default 'instant'
 
 Options:
-**instant** - Display bubble and continue on immediately
-**pause** - Display bubble, then wait **duration** before continuing
-**autoplay** - Display bubble, then calculate and wait based on label size before continuing
+* **instant** - Display bubble and continue on immediately
+* **pause** - Display bubble, then wait **duration** before continuing
+* **autoplay** - Display bubble, then calculate and wait based on label size before continuing
 
 ### allowSkip
 Optional boolean.  Allow user to skip wait with click/space/enter.
