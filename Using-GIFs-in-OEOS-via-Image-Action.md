@@ -18,6 +18,8 @@ To use GIF, WEBP, or any other non-jpeg image format, you'll need to upload them
 
    `https%3A%2F%2Fi.ibb.co%2Ft2SWK3q%2Fimg1.gif`
 
+   (Note:  The URL must be a direct link to the image, not a page that hosts the image.)
+
 4. Append that link to the file:placeholder.jpg locator in your Image action, along with some special sauce.
 
    The locator should now look like:
