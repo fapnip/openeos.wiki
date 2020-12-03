@@ -2,7 +2,7 @@
 
 Example:
 ```
-// Create and display new choice selection
+// Create and display new Choice instance
 var someChoices = new Choice({
   options: [
     {
@@ -58,10 +58,10 @@ A single argument, the Option object that triggered the complete, if any, is pas
 Optional callback function.
 Called if choice has been cancelled by a page change or other operation.
 
-## Methods
+## Instance Methods
 
 ### get(index)
-Return a option object for the given index.
+Return an Option instance for the given index.
 
 Throws an exception if index is out of range.
 
@@ -90,7 +90,7 @@ Optional Boolean.  Will default to false.
 ### color
 Optional String.  HTML background color of option.
 
-## Methods
+## Instance Methods
 
 ### label([string])
 Get or set the option's label
