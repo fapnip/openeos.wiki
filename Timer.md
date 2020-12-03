@@ -67,7 +67,7 @@ Return current loop for this timer, starting with 0
 # Timer Action Overrides in EOS editor
 Milovana's EOS editor does not natively support loops for its asynchronous timers.  
 
-To make an EOS Timer Action loop for a given number of times:
+To make an EOS Timer Action loop for a given number of times in OEOS:
 1. Turn on the timer's asynchronous mode.
 2. Add an EVAL action as the first Asynchronous action.
 3. In that eval action, add as the first line: `// oeos-timer-loops-[number of loop]`
