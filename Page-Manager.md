@@ -11,7 +11,7 @@ Return array of all page ids
 Returns id of current page
 
 ### pages.isEnabled(pageId)
-Return true if page is enabled, or missing, false if disabled.
+Return true if page is enabled or missing, false if disabled.
 
 ### pages.enable(pageId)
 Enable page
