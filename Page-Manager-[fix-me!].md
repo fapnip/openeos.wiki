@@ -1,1 +1,87 @@
-... Some day this will have docs for PageManager ...
+**Operations for managing page**
+
+# PageManager
+
+## Instance Methods
+
+### pages.list()
+Return array of all page names
+
+### pages.isEnabled(pageId)
+Return true if page is enabled, or missing, false if disabled.
+
+### pages.enable(pageId)
+Enable page
+
+### pages.disable(pageId)
+Disable page
+
+### pages.captureImageClicks([boolean])
+Get or set the current captureImageClicks setting.
+If enabled, and registered 'image-click' listeners on the pages object will be executed when an image is clicked.
+
+### pages.captureImageLoads([boolean])
+Get or set the current captureImageLoads setting.
+If enabled, and registered 'image-load' listeners on the pages object will be executed after an image is loaded and displayed.
+
+### pages.captureClicks([boolean])
+Get or set the current captureClicks setting.
+If enabled, and registered 'click' listeners on the pages object will be executed when the page is clicked.
+
+### pages.clearBubbles([keep])
+Clear bubbles on page, keeping that last 'keep' bubbles.  If keep isn't supplied, all bubbles will be cleared.
+
+### pages.hideBubbles([boolean])
+Get or set the current hideBubbles setting.
+If set, bubbles will not be displayed.
+
+### pages.getImage()
+Get the current image object
+
+### pages.setImage(locator)
+Sets the current image using the supplied image locator
+
+### pages.hideImage([boolen])
+Get or set the current hideImage setting.
+If set, image will not be displayed.
+
+### pages.addOnNextPageChange(function)
+Adds a function that will be called only one time the next time the page changes.
+
+### pages.removeOnNextPageChange(function)
+Removes a function that would have been called next time the page changes.
+
+### pages.fullHeightImage(locator)
+Get or set the current fullHeightImage setting.
+If set, image will be expanded to full height of the page.  If there are bubbles, they will display over the image.
+
+### pages.preload(target)
+Preloads page with the given target
+
+### pages.preloadImage(locator)
+Preloads an image using the given locator
+
+### pages.oeosVersion([version])
+Returns the current version, or -1, 0 or 1 if supplied version is less than, equal to, or greater than current version.
+
+### pages.barColor([htmlColor])
+Gets or sets the color of the top navigation bar of the page
+
+### pages.bgLockColor([htmlColor|falsy])
+Gets or sets or clears the color the page background should be locked to.
+If set, background color will not change when image changes.
+
+### pages.bgColor([htmlColor])
+Gets or sets the color the page background.
+Will change on next image change.
+
+### pages.goto(target)
+Loads the target page
+
+### pages.end()
+Ends the current tease
+
+
+
+
+
