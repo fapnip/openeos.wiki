@@ -32,7 +32,7 @@ If enabled, any registered 'image-load' listeners on the pages object will be ex
 ### pages.captureClicks([boolean])
 Get or set the current captureClicks setting.
 
-If enabled, and registered 'click' listeners on the pages object will be executed when the page is clicked.
+If enabled, any registered 'click' listeners on the pages object will be executed when the page is clicked.
 
 ### pages.clearBubbles([keep])
 Clear bubbles on page, keeping that last 'keep' bubbles.  If keep isn't supplied, all bubbles will be cleared.
