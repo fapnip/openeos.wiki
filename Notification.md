@@ -2,8 +2,8 @@
 
 Example:
 ```
-// Create and display new Timer instance
-new Notification({
+// Create and display new Notification instance
+var myNotification = new Notification({
   title: "Title",
   id: "myNotification",
   timerDuration: "10s",
@@ -15,6 +15,7 @@ new Notification({
     new Say({label: "You ran out of time."})
   }
 })
+myNotification.setTitle('A better Title')
 ```
 # Notification
 
