@@ -1,6 +1,6 @@
 The EOS editor on milovana.com only supports uploading JPEG images and MP3 files.   
 
-To use GIF, WEBP, or any other non-jpeg image format, you'll need to upload them to https://imgbb.com or https://freeimage.host and then link them by hand in an EOS Image Action's locator string, or link to them directly in script using `pages.setImage`
+To use GIF, WEBP, or any other non-jpeg image format, you'll need to upload them to https://imgbb.com or https://freeimage.host and then link them by hand in an EOS Image Action's locator string, or link to them directly in script using [`pages.setImage`](Page-Manager#pagessetimagelocator)
 
 **To create a link to a non JPEG in EOS:**
 
