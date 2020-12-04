@@ -15,7 +15,8 @@ var myNotification = new Notification({
     new Say({label: "You ran out of time."})
   }
 })
-myNotification.setTitle('A better Title')
+// Change notification title in 1.5 seconds.
+setTimeout(function() {myNotification.setTitle('A better Title')}, 1500)
 ```
 # Notification
 
