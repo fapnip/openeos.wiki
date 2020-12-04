@@ -5,7 +5,10 @@
 ## Instance Methods
 
 ### pages.list()
-Return array of all page names
+Return array of all page ids
+
+### pages.getCurrentPageId()
+Returns id of current page
 
 ### pages.isEnabled(pageId)
 Return true if page is enabled, or missing, false if disabled.
