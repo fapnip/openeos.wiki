@@ -133,3 +133,28 @@ To remove a page change event:
 ```
 pages.removeEventListener('page-change', doThisOnEveryPageChange)
 ```
+
+### click
+
+This event is fired when a page is clicked, but only if `pages.captureClicks(true)` is set.
+
+To register a page click event:
+```
+// Define your function
+function myClickHandler(e) {
+  console.log('Page clicked;  x = ' + e.value.x + ', y = ' + e.value.y ' at:', e.timeStamp)
+}
+// Add your listener
+pages.addEventListener('page-change', myClickHandler)
+// Record if someone else was capturing page clicks
+var wasCapturing = pages.captureClicks()
+// Start capturing page clicks
+pages.captureClicks(true)
+``` 
+
+To remove a page change event:
+```
+pages.removeEventListener('page-change', myClickHandler)
+// Restore previous click capture state
+pages.captureClicks(wasCapturing)
+```
