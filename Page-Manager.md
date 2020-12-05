@@ -216,11 +216,11 @@ This event is fired when the main page image is loaded, but only if `pages.captu
 To register an image-load event:
 ```
 // Define your function
-function myClickHandler(e) {
-  console.log('Image clicked;  x = ' + e.value.x + ', y = ' + e.value.y ' at:', e.timeStamp)
+function myImageLoadHandler(e) {
+  console.log('My image:' + e.value.href + ' loaded at:', e.timeStamp)
 }
 // Add your listener
-pages.addEventListener('image-load', myClickHandler)
+pages.addEventListener('image-load', myImageLoadHandler)
 // Record if someone else was capturing image-load as well
 var wasCapturing = pages.captureImageLoads()
 // Start capturing image-load
@@ -229,7 +229,7 @@ pages.captureImageLoads(true)
 
 To remove an image-load event:
 ```
-pages.removeEventListener('image-load', myClickHandler)
+pages.removeEventListener('image-load', myImageLoadHandler)
 // Restore previous image-load capture state
 pages.captureImageLoads(wasCapturing)
 ```
