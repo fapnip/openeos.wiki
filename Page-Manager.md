@@ -109,7 +109,27 @@ Loads the target page
 ### pages.end()
 Ends the current tease
 
+### pages.addEventListener(type, function)
+Adds a pages event listener of given type
 
+### pages.removeEventListener(type, function)
+Removes a pages event listener of given type
 
+## Instance Events
 
+### page-change
 
+This event is fired on every page change, before the new page has executed, and before images on the new page have pre-loaded and/or displayed.
+
+To register a page change event:
+```
+function doThisOnEveryPageChange(e) {
+  console.log('Page changed from ' + e.value.from + ' to ' + e.value.to ' at:', e.timeStamp)
+}
+pages.addEventListener('page-change', doThisOnEveryPageChange)
+``` 
+
+To remove a page change event:
+```
+pages.removeEventListener('page-change', doThisOnEveryPageChange)
+```
