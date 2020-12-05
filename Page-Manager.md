@@ -212,7 +212,7 @@ pages.captureImageLoads(wasCapturing)
 
 ### image-error
 
-This event is fired when the main page image encounters and error while loading, but only if [`pages.captureImageLoads(true)`](#pagescaptureimageloadsboolean) is set.
+This event is fired when the main page image encounters an error while loading, but only if [`pages.captureImageLoads(true)`](#pagescaptureimageloadsboolean) is set.
 
 To register an image-error event:
 ```
