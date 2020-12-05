@@ -27,12 +27,12 @@ If enabled, any registered 'image-click' listeners on the pages object will be e
 ### pages.captureImageLoads([boolean])
 Get or set the current captureImageLoads setting.
 
-If enabled, any registered 'image-load' listeners on the pages object will be executed after an image is loaded and displayed.
+If enabled, any registered 'image-load' listeners on the pages object will be executed after an image is loaded and displayed and image click events will not bubble up to page click events or to continue paused say events.
 
 ### pages.captureClicks([boolean])
 Get or set the current captureClicks setting.
 
-If enabled, any registered 'click' listeners on the pages object will be executed when the page is clicked.
+If enabled, any registered 'click' listeners on the pages object will be executed when the page is clicked and page click events will not bubble up to continue paused say events.
 
 ### pages.clearBubbles([keep])
 Clear bubbles on page, keeping that last 'keep' bubbles.  If keep isn't supplied, all bubbles will be cleared.
@@ -145,16 +145,41 @@ function myClickHandler(e) {
   console.log('Page clicked;  x = ' + e.value.x + ', y = ' + e.value.y ' at:', e.timeStamp)
 }
 // Add your listener
-pages.addEventListener('page-change', myClickHandler)
+pages.addEventListener('click', myClickHandler)
 // Record if someone else was capturing page clicks
 var wasCapturing = pages.captureClicks()
 // Start capturing page clicks
 pages.captureClicks(true)
 ``` 
 
-To remove a page change event:
+To remove a page click event:
 ```
-pages.removeEventListener('page-change', myClickHandler)
+pages.removeEventListener('click', myClickHandler)
 // Restore previous click capture state
 pages.captureClicks(wasCapturing)
+```
+
+### click-image
+
+This event is fired when the main page image is clicked, but only if `pages.captureImageClicks(true)` is set.
+
+To register an image-click event:
+```
+// Define your function
+function myClickHandler(e) {
+  console.log('Image clicked;  x = ' + e.value.x + ', y = ' + e.value.y ' at:', e.timeStamp)
+}
+// Add your listener
+pages.addEventListener('image-click', myClickHandler)
+// Record if someone else was capturing image-clicks as well
+var wasCapturing = pages.captureImageClicks()
+// Start capturing image-clicks
+pages.captureImageClicks(true)
+``` 
+
+To remove a image-click event:
+```
+pages.removeEventListener('image-click', myClickHandler)
+// Restore previous image-click capture state
+pages.captureImageClicks(wasCapturing)
 ```
