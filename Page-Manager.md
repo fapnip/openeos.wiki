@@ -64,6 +64,9 @@ pages.setImage('https://i.ibb.co/Rh1zcyX/a45c0233f7377c0a1a069db739957d55.gif', 
 })
 ```
 
+### pages.restartImage([onLoad], [onError])
+Restarts the current image.   Can be used to restart animated gifs.
+
 ### pages.hideImage([boolen])
 Get or set the current hideImage setting.
 
