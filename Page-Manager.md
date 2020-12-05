@@ -81,10 +81,10 @@ Get or set the current fullHeightImage setting.
 
 If set, image will be expanded to full height of the page.  If there are bubbles, they will display over the image.
 
-### pages.preload(target, [onLoad], [onError])
+### pages.preload(target)
 Preloads page with the given target
 
-### pages.preloadImage(locator)
+### pages.preloadImage(locator, [onLoad], [onError])
 Preloads an image using the given locator
 
 ### pages.oeosVersion([version])
