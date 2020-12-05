@@ -56,11 +56,11 @@ Example:
 ```
 pages.setImage('file:mypicture.jpg')
 // or
-pages.setImage('https://i.ibb.co/ZJ1w2xF/23794538.webp')
+pages.setImage('https://i.ibb.co/Rh1zcyX/a45c0233f7377c0a1a069db739957d55.gif')
 // or
-pages.setImage(['https://i.ibb.co/ZJ1w2xF/23794538.webp','file:mypicture.jpg'])
+pages.setImage(['https://i.ibb.co/Rh1zcyX/a45c0233f7377c0a1a069db739957d55.gif','file:mypicture.jpg'])
 // or
-pages.setImage('https://i.ibb.co/ZJ1w2xF/23794538.webp', function(e) {
+pages.setImage('hhttps://i.ibb.co/Rh1zcyX/a45c0233f7377c0a1a069db739957d55.gif', function(e) {
   console.log('My image:' + e.value.href + ' loaded at:', e.timeStamp)
 })
 ```
