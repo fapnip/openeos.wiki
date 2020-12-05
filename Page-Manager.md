@@ -209,3 +209,28 @@ pages.removeEventListener('image-load', myImageLoadHandler)
 // Restore previous image-load capture state
 pages.captureImageLoads(wasCapturing)
 ```
+
+### image-error
+
+This event is fired when the main page image encounters and error while loading, but only if [`pages.captureImageLoads(true)`](#pagescaptureimageloadsboolean) is set.
+
+To register an image-error event:
+```
+// Define your function
+function myImageErrorHandler(e) {
+  console.error('My image:' + e.value.href + ' failed loading at:', e.timeStamp)
+}
+// Add your listener
+pages.addEventListener('image-error', myImageErrorHandler)
+// Record if someone else was capturing image-load as well
+var wasCapturing = pages.captureImageLoads()
+// Start capturing image-load
+pages.captureImageLoads(true)
+``` 
+
+To remove an image-error event:
+```
+pages.removeEventListener('image-error', myImageErrorHandler)
+// Restore previous image-load capture state
+pages.captureImageLoads(wasCapturing)
+```
