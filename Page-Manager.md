@@ -183,3 +183,28 @@ pages.removeEventListener('image-click', myClickHandler)
 // Restore previous image-click capture state
 pages.captureImageClicks(wasCapturing)
 ```
+
+### image-click
+
+This event is fired when the main page image is clicked, but only if `pages.captureImageClicks(true)` is set.
+
+To register an image-click event:
+```
+// Define your function
+function myClickHandler(e) {
+  console.log('Image clicked;  x = ' + e.value.x + ', y = ' + e.value.y ' at:', e.timeStamp)
+}
+// Add your listener
+pages.addEventListener('image-click', myClickHandler)
+// Record if someone else was capturing image-clicks as well
+var wasCapturing = pages.captureImageClicks()
+// Start capturing image-clicks
+pages.captureImageClicks(true)
+``` 
+
+To remove an image-click event:
+```
+pages.removeEventListener('image-click', myClickHandler)
+// Restore previous image-click capture state
+pages.captureImageClicks(wasCapturing)
+```
