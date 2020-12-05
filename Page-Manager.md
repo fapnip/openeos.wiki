@@ -136,7 +136,7 @@ pages.removeEventListener('page-change', doThisOnEveryPageChange)
 
 ### click
 
-This event is fired when a page is clicked, but only if `pages.captureClicks(true)` is set.
+This event is fired when a page is clicked, but only if [`pages.captureClicks(true)`](#pagescaptureclicksboolean) is set.
 
 To register a page click event:
 ```
@@ -159,34 +159,10 @@ pages.removeEventListener('click', myClickHandler)
 pages.captureClicks(wasCapturing)
 ```
 
-### image-click
-
-This event is fired when the main page image is clicked, but only if `pages.captureImageClicks(true)` is set.
-
-To register an image-click event:
-```
-// Define your function
-function myClickHandler(e) {
-  console.log('Image clicked;  x = ' + e.value.x + ', y = ' + e.value.y ' at:', e.timeStamp)
-}
-// Add your listener
-pages.addEventListener('image-click', myClickHandler)
-// Record if someone else was capturing image-clicks as well
-var wasCapturing = pages.captureImageClicks()
-// Start capturing image-clicks
-pages.captureImageClicks(true)
-``` 
-
-To remove an image-click event:
-```
-pages.removeEventListener('image-click', myClickHandler)
-// Restore previous image-click capture state
-pages.captureImageClicks(wasCapturing)
-```
 
 ### image-click
 
-This event is fired when the main page image is clicked, but only if `pages.captureImageClicks(true)` is set.
+This event is fired when the main page image is clicked, but only if [`pages.captureImageClicks(true)`](#pagescaptureclicksboolean) is set.
 
 To register an image-click event:
 ```
@@ -211,7 +187,7 @@ pages.captureImageClicks(wasCapturing)
 
 ### image-load
 
-This event is fired when the main page image is loaded, but only if `pages.captureImageLoads(true)` is set.
+This event is fired when the main page image is loaded, but only if [`pages.captureImageLoads(true)`](#pagescaptureimageloadsboolean) is set.
 
 To register an image-load event:
 ```
