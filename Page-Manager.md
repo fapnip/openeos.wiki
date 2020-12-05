@@ -48,6 +48,15 @@ Get the current image object
 ### pages.setImage(locator)
 Sets the current image using the supplied image locator
 
+Example:
+```
+pages.setImage('file:mypicture.jpg')
+// or
+pages.setImage('https://i.ibb.co/ZJ1w2xF/23794538.webp')
+// or
+pages.setImage(['https://i.ibb.co/ZJ1w2xF/23794538.webp','file:mypicture.jpg'])
+```
+
 ### pages.hideImage([boolen])
 Get or set the current hideImage setting.
 
