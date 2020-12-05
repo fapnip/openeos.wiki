@@ -61,7 +61,7 @@ pages.setImage('https://i.ibb.co/ZJ1w2xF/23794538.webp')
 pages.setImage(['https://i.ibb.co/ZJ1w2xF/23794538.webp','file:mypicture.jpg'])
 // or
 pages.setImage('https://i.ibb.co/ZJ1w2xF/23794538.webp', function(e) {
-  conaole.log('My image:' + e.value.href + ' loaded at:', e.timeStamp)
+  console.log('My image:' + e.value.href + ' loaded at:', e.timeStamp)
 })
 ```
 
