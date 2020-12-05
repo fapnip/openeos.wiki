@@ -15,7 +15,7 @@ var someChoices = new Choice({
       label: "The Best Button",
       keep: true, // Don't close choices after click
       onSelect: function () {
-        // Keep change button name
+        // Keep changing button name
         this.label(this.label().match(/^The/) ? "A different name" : "The Best Button")
       },
     },
