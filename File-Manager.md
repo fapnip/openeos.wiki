@@ -13,6 +13,6 @@ Return file object
 ### FileManager.galleries()
 Return array of all gallery Ids
 
-### FileManager.gallery(galleryIds)
+### FileManager.gallery(galleryId)
 Return gallery object
 
