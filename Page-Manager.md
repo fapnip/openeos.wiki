@@ -45,8 +45,12 @@ If set, bubbles will not be displayed.
 ### pages.getImage()
 Get the current image object
 
-### pages.setImage(locator)
+### pages.setImage(locator, [onLoad], [onError])
 Sets the current image using the supplied image locator
+
+* **locator** Required String locator or Array of locators
+* **onLoad** Optional Function. Called after image has loaded
+* **onError** Optional Function. Called if image load failed
 
 Example:
 ```
@@ -55,6 +59,10 @@ pages.setImage('file:mypicture.jpg')
 pages.setImage('https://i.ibb.co/ZJ1w2xF/23794538.webp')
 // or
 pages.setImage(['https://i.ibb.co/ZJ1w2xF/23794538.webp','file:mypicture.jpg'])
+// or
+pages.setImage('https://i.ibb.co/ZJ1w2xF/23794538.webp', function(e) {
+  conaole.log('My image:' + e.value.href + ' loaded at:', e.timeStamp)
+})
 ```
 
 ### pages.hideImage([boolen])
@@ -73,7 +81,7 @@ Get or set the current fullHeightImage setting.
 
 If set, image will be expanded to full height of the page.  If there are bubbles, they will display over the image.
 
-### pages.preload(target)
+### pages.preload(target, [onLoad], [onError])
 Preloads page with the given target
 
 ### pages.preloadImage(locator)
