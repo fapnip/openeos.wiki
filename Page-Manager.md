@@ -22,17 +22,17 @@ Disable page
 ### pages.captureImageClicks([boolean])
 Get or set the current captureImageClicks setting.
 
-If enabled, any registered 'image-click' listeners on the pages object will be executed when an image is clicked.
+If enabled, any registered [`image-click`](#image-click) listeners on the pages object will be executed when an image is clicked.
 
 ### pages.captureImageLoads([boolean])
 Get or set the current captureImageLoads setting.
 
-If enabled, any registered 'image-load' listeners on the pages object will be executed after an image is loaded and displayed and image click events will not bubble up to page click events or to continue paused say events.
+If enabled, any registered [`image-load`](#image-load) listeners on the pages object will be executed after an image is loaded and displayed and image click events will not bubble up to page click events or to continue paused say events.
 
 ### pages.captureClicks([boolean])
 Get or set the current captureClicks setting.
 
-If enabled, any registered 'click' listeners on the pages object will be executed when the page is clicked and page click events will not bubble up to continue paused say events.
+If enabled, any registered [`click`](#click) listeners on the pages object will be executed when the page is clicked and page click events will not bubble up to continue paused say events.
 
 ### pages.clearBubbles([keep])
 Clear bubbles on page, keeping that last 'keep' bubbles.  If keep isn't supplied, all bubbles will be cleared.
