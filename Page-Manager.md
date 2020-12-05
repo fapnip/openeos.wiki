@@ -24,11 +24,6 @@ Get or set the current captureImageClicks setting.
 
 If enabled, any registered [`image-click`](#image-click) listeners on the pages object will be executed when an image is clicked.
 
-### pages.captureImageLoads([boolean])
-Get or set the current captureImageLoads setting.
-
-If enabled, any registered [`image-load`](#image-load) listeners on the pages object will be executed after an image is loaded and displayed and image click events will not bubble up to page click events or to continue paused say events.
-
 ### pages.captureClicks([boolean])
 Get or set the current captureClicks setting.
 
@@ -189,7 +184,7 @@ pages.captureImageClicks(wasCapturing)
 
 ### image-load
 
-This event is fired when the main page image is loaded, but only if [`pages.captureImageLoads(true)`](#pagescaptureimageloadsboolean) is set.
+This event is fired when the main page image is loaded.
 
 To register an image-load event:
 ```
@@ -199,22 +194,16 @@ function myImageLoadHandler(e) {
 }
 // Add your listener
 pages.addEventListener('image-load', myImageLoadHandler)
-// Record if someone else was capturing image-load as well
-var wasCapturing = pages.captureImageLoads()
-// Start capturing image-load
-pages.captureImageLoads(true)
 ``` 
 
 To remove an image-load event:
 ```
 pages.removeEventListener('image-load', myImageLoadHandler)
-// Restore previous image-load capture state
-pages.captureImageLoads(wasCapturing)
 ```
 
 ### image-error
 
-This event is fired when the main page image encounters an error while loading, but only if [`pages.captureImageLoads(true)`](#pagescaptureimageloadsboolean) is set.
+This event is fired when the main page image encounters an error while loading.
 
 To register an image-error event:
 ```
@@ -224,15 +213,9 @@ function myImageErrorHandler(e) {
 }
 // Add your listener
 pages.addEventListener('image-error', myImageErrorHandler)
-// Record if someone else was capturing image-load as well
-var wasCapturing = pages.captureImageLoads()
-// Start capturing image-load
-pages.captureImageLoads(true)
 ``` 
 
 To remove an image-error event:
 ```
 pages.removeEventListener('image-error', myImageErrorHandler)
-// Restore previous image-load capture state
-pages.captureImageLoads(wasCapturing)
 ```
