@@ -118,7 +118,7 @@ Removes a pages event listener of given type
 
 This event is fired on every page change, before the new page has executed, and before images on the new page have pre-loaded and/or displayed.
 
-To register a page change event:
+To register a page change event listener:
 ```
 function doThisOnEveryPageChange(e) {
   console.log('Page changed from ' + e.value.from + ' to ' + e.value.to ' at:', e.timeStamp)
@@ -126,7 +126,7 @@ function doThisOnEveryPageChange(e) {
 pages.addEventListener('page-change', doThisOnEveryPageChange)
 ``` 
 
-To remove a page change event:
+To remove a page change event listener:
 ```
 pages.removeEventListener('page-change', doThisOnEveryPageChange)
 ```
@@ -135,7 +135,7 @@ pages.removeEventListener('page-change', doThisOnEveryPageChange)
 
 This event is fired when a page is clicked, but only if [`pages.captureClicks(true)`](#pagescaptureclicksboolean) is set.
 
-To register a page click event:
+To register a page click event listener:
 ```
 // Define your function
 function myClickHandler(e) {
@@ -149,7 +149,7 @@ var wasCapturing = pages.captureClicks()
 pages.captureClicks(true)
 ``` 
 
-To remove a page click event:
+To remove a page click event listener:
 ```
 pages.removeEventListener('click', myClickHandler)
 // Restore previous click capture state
@@ -161,7 +161,7 @@ pages.captureClicks(wasCapturing)
 
 This event is fired when the main page image is clicked, but only if [`pages.captureImageClicks(true)`](#pagescaptureclicksboolean) is set.
 
-To register an image-click event:
+To register an image-click event listener:
 ```
 // Define your function
 function myClickHandler(e) {
@@ -175,7 +175,7 @@ var wasCapturing = pages.captureImageClicks()
 pages.captureImageClicks(true)
 ``` 
 
-To remove an image-click event:
+To remove an image-click event listener:
 ```
 pages.removeEventListener('image-click', myClickHandler)
 // Restore previous image-click capture state
@@ -186,7 +186,7 @@ pages.captureImageClicks(wasCapturing)
 
 This event is fired when the main page image is loaded.
 
-To register an image-load event:
+To register an image-load event listener:
 ```
 // Define your function
 function myImageLoadHandler(e) {
@@ -196,7 +196,7 @@ function myImageLoadHandler(e) {
 pages.addEventListener('image-load', myImageLoadHandler)
 ``` 
 
-To remove an image-load event:
+To remove an image-load event listener:
 ```
 pages.removeEventListener('image-load', myImageLoadHandler)
 ```
@@ -205,7 +205,7 @@ pages.removeEventListener('image-load', myImageLoadHandler)
 
 This event is fired when the main page image encounters an error while loading.
 
-To register an image-error event:
+To register an image-error event listener:
 ```
 // Define your function
 function myImageErrorHandler(e) {
@@ -215,7 +215,7 @@ function myImageErrorHandler(e) {
 pages.addEventListener('image-error', myImageErrorHandler)
 ``` 
 
-To remove an image-error event:
+To remove an image-error event listener:
 ```
 pages.removeEventListener('image-error', myImageErrorHandler)
 ```
