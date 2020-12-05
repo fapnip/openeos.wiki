@@ -48,7 +48,7 @@ Get the current image object
 ### pages.setImage(locator, [onLoad], [onError])
 Sets the current image using the supplied image locator
 
-NOTE:  Images loaded via setImage, and an via an EOS Image Action, are not automatically pre-loaded on page preload.  You would need to use [pages.preloadImage](#preloadimage) at some previous point to preload the image.
+**NOTE:**  Images loaded directly via setImage, and an via an EOS Image Action, are **not automatically pre-loaded** on page preload.  You would need to use [pages.preloadImage](#preloadimage) at some previous point to preload the image.
 
 * **locator** Required String locator or Array of locators
 * **onLoad** Optional Function. Called after image has loaded
