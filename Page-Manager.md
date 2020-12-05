@@ -100,7 +100,7 @@ If set, background color will not change when image changes.
 ### pages.bgColor([htmlColor])
 Gets or sets the color the page background.
 
-Will change on next image change.
+Will change to calculated bgcolor on next image change.
 
 ### pages.goto(target)
 Loads the target page
