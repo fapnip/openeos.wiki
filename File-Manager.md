@@ -11,8 +11,8 @@ Return array of all file names
 Return file object
 
 ### FileManager.galleries()
-Return array of all gallery locators
+Return array of all gallery Ids
 
-### FileManager.gallery(locator)
+### FileManager.gallery(galleryIds)
 Return gallery object
 
