@@ -159,7 +159,7 @@ pages.removeEventListener('click', myClickHandler)
 pages.captureClicks(wasCapturing)
 ```
 
-### click-image
+### image-click
 
 This event is fired when the main page image is clicked, but only if `pages.captureImageClicks(true)` is set.
 
