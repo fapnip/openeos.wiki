@@ -177,7 +177,7 @@ var wasCapturing = pages.captureImageClicks()
 pages.captureImageClicks(true)
 ``` 
 
-To remove a image-click event:
+To remove an image-click event:
 ```
 pages.removeEventListener('image-click', myClickHandler)
 // Restore previous image-click capture state
