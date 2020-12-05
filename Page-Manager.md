@@ -53,6 +53,8 @@ Example:
 ```
 pages.setImage('file:mypicture.jpg')
 // or
+pages.setImage('gallery:735c4bbe-f318-4993-809a-a71f258f3678/1104256')
+// or
 pages.setImage('https://i.ibb.co/Rh1zcyX/a45c0233f7377c0a1a069db739957d55.gif')
 // or
 pages.setImage(['https://i.ibb.co/Rh1zcyX/a45c0233f7377c0a1a069db739957d55.gif','file:mypicture.jpg'])
