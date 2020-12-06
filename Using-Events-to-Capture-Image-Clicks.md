@@ -1,6 +1,6 @@
 **Example of how to capture a click event on the current page image**
 
-Put the following in an Eval Action:
+Put the following in an Eval Action at the point where you'd like to capture clicks:
 ```
 // Click Event Example
 // (Wrap in immediate function to avoid polluting global scope)
@@ -9,8 +9,8 @@ Put the following in an Eval Action:
   // Define the function we'll execute on click
   function myImageClickHandler(e) {
     // Get coordinates of click, relative to image, from event object
-    var x = e.value.x; // A float value from 0 to 1, with 0 being the left edge of the image, 1 the right
-    var y = e.value.y; // A float value from 0 to 1, with 0 being the top edge of the image, 1 the bottom
+    var x = e.value.x // A float value from 0 to 1, with 0 being the left edge of the image, 1 the right
+    var y = e.value.y // A float value from 0 to 1, with 0 being the top edge of the image, 1 the bottom
     if (x < 0.5) {
       // Left half of the image was clicked
       if (y < 0.5) {
