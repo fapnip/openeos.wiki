@@ -41,7 +41,7 @@ Put the following in an Eval Action at the point where you'd like to capture cli
   // Add a function to clean up our listener when page changes
   pages.addOnNextPageChange(function() {
     // Stop capturing image-clicks
-    pages.captureImageClicks(true)
+    pages.captureImageClicks(false)
     // Remove our event listener
     pages.removeEventLister('image-click', myImageClickHandler)
   })
