@@ -139,6 +139,25 @@ To remove a page change event listener:
 pages.removeEventListener('page-change', doThisOnEveryPageChange)
 ```
 
+### visibilitychange
+
+This event is fired when the browser tab/window displaying this tease loses or gains focus.
+
+Can be used to pause / continue / restart audio, animations, etc.
+
+To register a visibilitychange event listener:
+```
+function onVisibilityChange(e) {
+  console.log('User has ' + (pages.visibilityState() === 'visible' ? 'returned to' : 'left') + ' the tease.')
+}
+pages.addEventListener('visibilitychange', onVisibilityChange)
+``` 
+
+To remove a visibilitychange event listener:
+```
+pages.removeEventListener('visibilitychange', onVisibilityChange)
+```
+
 ### click
 
 This event is fired when a page is clicked, but only if [`pages.captureClicks(true)`](#pagescaptureclicksboolean) is set.
