@@ -11,6 +11,7 @@ Put the following in an Eval Action at the point where you'd like to capture cli
     // Get coordinates of click, relative to image, from event object
     var x = e.value.x // A float value from 0 to 1, with 0 being the left edge of the image, 1 the right
     var y = e.value.y // A float value from 0 to 1, with 0 being the top edge of the image, 1 the bottom
+    // Go to a page based on where they clicked
     if (x < 0.5) {
       // Left half of the image was clicked
       if (y < 0.5) {
