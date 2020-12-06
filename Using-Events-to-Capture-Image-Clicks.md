@@ -33,7 +33,7 @@ Put the following in an Eval Action at the point where you'd like to capture cli
   }
 
   // Add our function as an image-click listener
-  pages.addEventLister('image-click', myImageClickHandler)
+  pages.addEventListener('image-click', myImageClickHandler)
 
   // Enable image-click listeners
   pages.captureImageClicks(true)
@@ -43,7 +43,7 @@ Put the following in an Eval Action at the point where you'd like to capture cli
     // Stop capturing image-clicks
     pages.captureImageClicks(false)
     // Remove our event listener
-    pages.removeEventLister('image-click', myImageClickHandler)
+    pages.removeEventListener('image-click', myImageClickHandler)
   })
 
 }())
