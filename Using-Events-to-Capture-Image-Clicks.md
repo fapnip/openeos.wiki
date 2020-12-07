@@ -8,6 +8,8 @@ Put the following in an Eval Action at the point where you'd like to capture cli
 
   // Define the function we'll execute on click
   function myImageClickHandler(e) {
+    // Don't allow anyone else to handle this click
+    e.stopImmediatePropagation()
     // Get coordinates of click, relative to image, from event object
     var x = e.value.x // A float value from 0 to 1, with 0 being the left edge of the image, 1 the right
     var y = e.value.y // A float value from 0 to 1, with 0 being the top edge of the image, 1 the bottom
@@ -36,13 +38,8 @@ Put the following in an Eval Action at the point where you'd like to capture cli
   // Add our function as an image-click listener
   pages.addEventListener('image-click', myImageClickHandler)
 
-  // Enable image-click listeners
-  pages.captureImageClicks(true)
-
   // Add a function to clean up our listener when page changes
   pages.addOnNextPageChange(function() {
-    // Stop capturing image-clicks
-    pages.captureImageClicks(false)
     // Remove our event listener
     pages.removeEventListener('image-click', myImageClickHandler)
   })
