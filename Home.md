@@ -15,4 +15,4 @@ OpenEOS, and this Wiki, are currently under heavy development.  Expect changes.
 * Creating teases that use it and [letting fapnip know about it at Milovana.com](https://milovana.com/forum/viewtopic.php?f=2&t=23533) or adding it to the [OEOS Tease List](https://github.com/fapnip/openeos/wiki/~-OEOS-Tease-List) page.
 * Testing existing teases on it, and contributing bug reports and/or feature requests in the [issues area](https://github.com/fapnip/openeos/issues).
 * Contributing code to the project via pull requests.
-* Help complete API documentation in this Wiki.
+* Help maintain API documentation in this Wiki.
