@@ -1,7 +1,7 @@
 **Create and display a list of options for selection**
 
 Example:
-```
+```js
 // Create and display new Choice instance
 var someChoices = new Choice({
   options: [
