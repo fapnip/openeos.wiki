@@ -1,7 +1,7 @@
 **Create and display a Say bubble**
 
 Example:
-```
+```js
 // Create and display new Say instance
 new Say({
     label: "<p>Do you like ducks?</p>",
