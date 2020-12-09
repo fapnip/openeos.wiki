@@ -1,7 +1,7 @@
 **Create and display a Notification**
 
 Example:
-```
+```js
 // Create and display new Notification instance
 var myNotification = new Notification({
   title: "Title",
