@@ -1,7 +1,7 @@
 **Create and display a Prompt bubble**
 
 Example:
-```
+```js
 // Create and display new Prompt instance
 new Say({
   label:"<p>What's your name?</p>"
