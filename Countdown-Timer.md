@@ -1,7 +1,7 @@
 **Create and display a Countdown Timer**
 
 Example:
-```
+```js
 // Create and display new Timer instance
 new Timer({
   duration: "3s",
