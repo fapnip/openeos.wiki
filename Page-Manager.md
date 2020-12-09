@@ -40,7 +40,7 @@ Sets the current image using the supplied image locator
 * **onError** Optional Function. Called if image load failed
 
 Example:
-```
+```js
 pages.setImage('file:mypicture.jpg')
 // or
 pages.setImage('gallery:735c4bbe-f318-4993-809a-a71f258f3678/1104256')
@@ -117,7 +117,7 @@ Removes a pages event listener of given type
 This event is fired on every page change, before the new page has executed, and before images on the new page have pre-loaded and/or displayed.
 
 To register a page change event listener:
-```
+```js
 function doThisOnEveryPageChange(e) {
   console.log('Page changed from ' + e.value.from + ' to ' + e.value.to ' at:', e.timeStamp)
 }
@@ -125,7 +125,7 @@ pages.addEventListener('change', doThisOnEveryPageChange)
 ``` 
 
 To remove a page change event listener:
-```
+```js
 pages.removeEventListener('change', doThisOnEveryPageChange)
 ```
 
@@ -136,7 +136,7 @@ This event is fired when the browser tab/window displaying this tease loses or g
 Can be used to pause / continue / restart audio, animations, etc.
 
 To register a visibilitychange event listener:
-```
+```js
 function onVisibilityChange(e) {
   console.log('User has ' + (pages.visibilityState() === 'visible' ? 'returned to' : 'left') + ' the tease.')
 }
@@ -144,7 +144,7 @@ pages.addEventListener('visibilitychange', onVisibilityChange)
 ``` 
 
 To remove a visibilitychange event listener:
-```
+```js
 pages.removeEventListener('visibilitychange', onVisibilityChange)
 ```
 
@@ -153,7 +153,7 @@ pages.removeEventListener('visibilitychange', onVisibilityChange)
 This event is fired when a page is clicked.
 
 To register a page click event listener:
-```
+```js
 // Define your function
 function myClickHandler(e) {
   console.log('Page clicked;  x = ' + e.value.x + ', y = ' + e.value.y ' at:', e.timeStamp)
@@ -170,7 +170,7 @@ pages.addEventListener('click', myClickHandler)
 ``` 
 
 To remove a page click event listener:
-```
+```js
 pages.removeEventListener('click', myClickHandler)
 ```
 
@@ -180,7 +180,7 @@ pages.removeEventListener('click', myClickHandler)
 This event is fired when the main page image is clicked.
 
 To register an image-click event listener:
-```
+```js
 // Define your function
 function myClickHandler(e) {
   console.log('Image clicked;  x = ' + e.value.x + ', y = ' + e.value.y ' at:', e.timeStamp)
@@ -197,7 +197,7 @@ pages.addEventListener('image-click', myClickHandler)
 ``` 
 
 To remove an image-click event listener:
-```
+```js
 pages.removeEventListener('image-click', myClickHandler)
 ```
 
@@ -206,7 +206,7 @@ pages.removeEventListener('image-click', myClickHandler)
 This event is fired when the main page image is loaded.
 
 To register an image-load event listener:
-```
+```js
 // Define your function
 function myImageLoadHandler(e) {
   console.log('My image:' + e.value.href + ' loaded at:', e.timeStamp)
@@ -216,7 +216,7 @@ pages.addEventListener('image-load', myImageLoadHandler)
 ``` 
 
 To remove an image-load event listener:
-```
+```js
 pages.removeEventListener('image-load', myImageLoadHandler)
 ```
 
@@ -225,7 +225,7 @@ pages.removeEventListener('image-load', myImageLoadHandler)
 This event is fired when the main page image encounters an error while loading.
 
 To register an image-error event listener:
-```
+```js
 // Define your function
 function myImageErrorHandler(e) {
   console.error('My image:' + e.value.href + ' failed loading at:', e.timeStamp)
@@ -235,6 +235,6 @@ pages.addEventListener('image-error', myImageErrorHandler)
 ``` 
 
 To remove an image-error event listener:
-```
+```js
 pages.removeEventListener('image-error', myImageErrorHandler)
 ```
