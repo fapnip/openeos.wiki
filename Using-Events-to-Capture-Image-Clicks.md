@@ -1,7 +1,7 @@
 **Example of how to capture a click event on the current page image**
 
 Put the following in an Eval Action at the point where you'd like to capture clicks:
-```
+```js
 // Click Event Example
 // (Wrap in immediate function to avoid polluting global scope)
 ;(function(){
