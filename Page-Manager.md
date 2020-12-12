@@ -71,7 +71,7 @@ Adds a function that will be called only one time the next time the page changes
 ### pages.removeOnNextPageChange(function)
 Removes a function that would have been called next time the page changes.
 
-### pages.fullHeightImage(locator)
+### pages.fullHeightImage([boolean])
 Get or set the current fullHeightImage setting.
 
 If set, image will be expanded to full height of the page.  If there are bubbles, they will display over the image.
