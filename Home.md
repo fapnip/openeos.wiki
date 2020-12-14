@@ -22,7 +22,7 @@ OpenEOS, and this Wiki, are currently under heavy development.  Expect changes.
  * [Using Image Overlays](Using-Image-Overlays)
  * [Using OEOS Stylesheets (CSS)](Using-OEOS-Stylesheets-(CSS))
 
-3. Import [one of the existing OEOS demos](~-OEOS-Tease-List) into your own tease in the [EOS editor](https://milovana.com/eos/editor), and play around with it.
+3. Import [one of the existing OEOS demos](~-OEOS-Tease-List) into your own tease in Milovana's [EOS editor](https://milovana.com/eos/editor), and play around with it.
 
 ## Contributing
 **If you'd like to see development of OEOS continue, please show your support by:**
