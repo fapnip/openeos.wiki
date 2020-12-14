@@ -14,14 +14,15 @@ Put the following in an EVAL Action at the point where you'd like to display you
       var myRedDot = document.createElement('div')
       myRedDot.style.backgroundColor = 'red' // Make it red
       myRedDot.style.borderRadius = '100%' // Round
-      myRedDot.style.width = '50px' // 50 pixels wide
-      myRedDot.style.height = '50px' // 50 pixels tall
+      myRedDot.style.width = '20%' // 20% of image width
+      myRedDot.style.height = '0' // Hack to make height same as width
+      myRedDot.style.paddingBottom = '20%' // Hack to make height same as width
       myRedDot.style.position = 'absolute' // position absolute
       myRedDot.style.top = '50%' // in the middle
       myRedDot.style.left = '50%' // in the center
       myRedDot.style.transform = 'translate(-50%, -50%)' // offset so it's centered
       // Allow the red dot to get pointer events (clicks, etc)
-      myRedDot.style.pointerEvents = 'auto'
+      myRedDot.style.pointerEvents = 'all'
       // Add mouse over action to red dot
       myRedDot.onmouseover = function() {
         myRedDot.style.backgroundColor = 'blue' // Make it blue
