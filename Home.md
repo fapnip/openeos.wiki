@@ -1,3 +1,5 @@
+## About
+
 OpenEOS (OEOS) is an open source implementation of the EOS tease player from Milovana.com, with more features than the original EOS player.
 
 To create your own teases that can be played by OEOS, for now you'll need to use the [EOS editor](https://milovana.com/eos/editor) at milovana.com.
@@ -9,6 +11,15 @@ To play your EOS teases on OEOS, for now you can use the preview player:
 (The URL of the OEOS player will change when/if it gets a permanent home.)
 
 OpenEOS, and this Wiki, are currently under heavy development.  Expect changes.
+
+## Getting started
+
+1. Look at the index of this Wiki, and find a subject that interests you. 
+
+2. Have a look at these examples:
+ * [Using-GIFs-in-OEOS-via-Image-Action](Using GIFs in OEOS via Image Action)
+ * [Using-Events-to-Capture-Image-Clicks](Using Events to Capture Image Clicks)
+ * [Using-Image-Overlays](Using Image Overlays)
 
 **If you'd like to see development of OEOS continue, please show your support by:**
 
