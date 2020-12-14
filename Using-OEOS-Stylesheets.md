@@ -9,4 +9,4 @@ Put the following in an, or in your init script.  The CSS will be loaded upon te
 */
 ```
 
-Notice the the CSS must start with `/*--oeos-stylesheet` and end with `*/`.  Additionally, the CSS **must not contain** `/*` or `*/`.
+Notice that the CSS must start with `/*--oeos-stylesheet` and end with `*/`.  Additionally, the CSS **must not contain** `/*` or `*/`.
