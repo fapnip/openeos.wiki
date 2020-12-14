@@ -1,6 +1,6 @@
 **Example of how to display stuff over the main page image**
 
-Put the following in an Eval Action at the point where you'd like to display your stuff:
+Put the following in an EVAL Action at the point where you'd like to display your stuff:
 ```js
 // Wrap in immediate function to avoid pollution of global scope
 (function(){
