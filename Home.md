@@ -16,3 +16,7 @@ OpenEOS, and this Wiki, are currently under heavy development.  Expect changes.
 * Creating teases that use it and [letting fapnip know about it at Milovana.com](https://milovana.com/forum/viewtopic.php?f=2&t=23533) or adding it to the [OEOS Tease List](https://github.com/fapnip/openeos/wiki/~-OEOS-Tease-List) page.
 * Contributing code to the project via pull requests.
 * Help maintain this Wiki.
+
+**Known Issues**
+
+* Numerous retendering issues in FireFox.  Working on a fix.
