@@ -17,9 +17,9 @@ OpenEOS, and this Wiki, are currently under heavy development.  Expect changes.
 1. Look at the index of this Wiki, and find a subject that interests you. 
 
 2. Have a look at these examples:
- * [Using-GIFs-in-OEOS-via-Image-Action](Using GIFs in OEOS via Image Action)
- * [Using-Events-to-Capture-Image-Clicks](Using Events to Capture Image Clicks)
- * [Using-Image-Overlays](Using Image Overlays)
+ * [Using GIFs in OEOS via Image Action](Using-GIFs-in-OEOS-via-Image-Action)
+ * [Using Events to Capture Image Clicks](Using-Events-to-Capture-Image-Clicks)
+ * [Using Image Overlays](Using-Image-Overlays)
 
 **If you'd like to see development of OEOS continue, please show your support by:**
 
