@@ -33,7 +33,7 @@ Put the following in an EVAL Action at the point where you'd like to display you
       // Add on click action
       myRedDot.onclick = function(e) {
         // Say something when clicked
-        new Say({label: 'Hey!', tpye: 'instant'})
+        new Say({label: 'Hey!', type: 'instant'})
         // Don't allow the click event to bubble up
         e.preventDefault()
         // Remove the overlay after click
