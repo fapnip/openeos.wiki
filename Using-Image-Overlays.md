@@ -14,8 +14,8 @@ Put the following in an EVAL Action at the point where you'd like to display you
       var myRedDot = document.createElement('div')
       myRedDot.style.backgroundColor = 'red' // Make it red
       myRedDot.style.borderRadius = '100%' // Round
-      myRedDot.style.width = '20%' // 20px wide
-      myRedDot.style.height = '20%' // 20px high
+      myRedDot.style.width = '50px' // 50px wide
+      myRedDot.style.height = '50px' // 50px high
       myRedDot.style.position = 'absolute' // position absolute
       myRedDot.style.top = '50%' // in the middle
       myRedDot.style.left = '50%' // in the center
