@@ -20,6 +20,7 @@ OpenEOS, and this Wiki, are currently under heavy development.  Expect changes.
  * [Using GIFs in OEOS via Image Action](Using-GIFs-in-OEOS-via-Image-Action)
  * [Using Events to Capture Image Clicks](Using-Events-to-Capture-Image-Clicks)
  * [Using Image Overlays](Using-Image-Overlays)
+ * [Using OEOS Stylesheets (CSS)](Using-OEOS-Stylesheets-(CSS))
 
 **If you'd like to see development of OEOS continue, please show your support by:**
 
