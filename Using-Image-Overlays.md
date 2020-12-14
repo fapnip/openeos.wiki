@@ -7,7 +7,7 @@ Put the following in an EVAL Action at the point where you'd like to display you
 
   // Create a new overlay object
   var myOverlay = new Overlay({
-    type: 'image',
+    type: 'image', // Overlay the image (could also use 'page')
     ready: function(el) {
       // When the overlay's element is ready:
       // Create a new element for my red dot example
