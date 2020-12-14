@@ -7,7 +7,7 @@ Put the following in an EVAL Action at the point where you'd like to display you
 
   // Create a new overlay object
   var myOverlay = new Overlay({
-    type: 'image', // Overlay image (could also use 'page')
+    type: 'image',
     ready: function(el) {
       // When the overlay's element is ready:
       // Create a new element for my red dot example
@@ -20,6 +20,26 @@ Put the following in an EVAL Action at the point where you'd like to display you
       myRedDot.style.top = '50%' // in the middle
       myRedDot.style.left = '50%' // in the center
       myRedDot.style.transform = 'translate(-50%, -50%)' // offset so it's centered
+      // Allow the red dot to get pointer events (clicks, etc)
+      myRedDot.style.pointerEvents = 'all'
+      // Add mouse over action to red dot
+      myRedDot.onmouseover = function() {
+        myRedDot.style.backgroundColor = 'blue' // Make it blue
+      }
+      // Add mouse out action to red dot
+      myRedDot.onmouseout = function() {
+        myRedDot.style.backgroundColor = 'red' // Make it red again
+      }
+      // Add on click action
+      myRedDot.onclick = function(e) {
+        // Say something when clicked
+        new Say({label: 'Hey!', tpye: 'instant'})
+        // Don't allow the click event to bubble up
+        e.preventDefault()
+        // Remove the overlay after click
+        myOverlay.remove()
+      }
+      
       // Add the red dot to the overlay element
       el.appendChild(myRedDot)
     }
