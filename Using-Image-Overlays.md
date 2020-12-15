@@ -22,14 +22,6 @@ Put the following in an EVAL Action at the point where you'd like to display you
       myRedDot.style.transform = 'translate(-50%, -50%)' // offset so it's centered
       // Allow the red dot to get pointer events (clicks, etc)
       myRedDot.style.pointerEvents = 'auto'
-      // Add mouse over action to red dot
-      myRedDot.onmouseover = function() {
-        myRedDot.style.backgroundColor = 'blue' // Make it blue
-      }
-      // Add mouse out action to red dot
-      myRedDot.onmouseout = function() {
-        myRedDot.style.backgroundColor = 'red' // Make it red again
-      }
       // Add on click action
       myRedDot.onclick = function(e) {
         // Say something when clicked
