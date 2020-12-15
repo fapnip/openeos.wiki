@@ -42,7 +42,7 @@ Optional String. HTML (xss filtered) to display in the button.  No button if fal
 Optional Function. Called when button is clicked.  Notification is removed.
 
 ### ready
-Optional Function. Called when notification has been rendered and is ready.  Passes notification's element to function.
+Optional Function. Called when notification has been rendered and is ready.  Passes notification's abstracted [HTMLElement](https://developer.mozilla.org/en-US/docs/Web/API/HTMLElement) to function.
 
 Example
 ```js
