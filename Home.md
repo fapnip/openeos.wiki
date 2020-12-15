@@ -14,15 +14,15 @@ OpenEOS, and this Wiki, are currently under heavy development.  Expect changes.
 
 ## Getting started
 
-1. Look at the index of this Wiki, and find a subject that interests you. 
+1. **Look at the index of this Wiki, and find a subject that interests you.** 
 
-2. Have a look at these examples:
+2. **Have a look at these examples:**
  * [Using GIFs in OEOS via Image Action](Using-GIFs-in-OEOS-via-Image-Action)
  * [Using Events to Capture Image Clicks](Using-Events-to-Capture-Image-Clicks)
  * [Using Image Overlays](Using-Image-Overlays)
  * [Using OEOS Stylesheets (CSS)](Using-OEOS-Stylesheets-(CSS))
 
-3. Import [one of the existing OEOS demos](~-OEOS-Tease-List) into your own tease in Milovana's [EOS editor](https://milovana.com/eos/editor), and play around with it.
+3. **Import [one of the existing OEOS demos](~-OEOS-Tease-List) into your own tease in Milovana's [EOS editor](https://milovana.com/eos/editor), and play around with it.**
 
 ## Contributing
 **If you'd like to see development of OEOS continue, please show your support by:**
