@@ -59,7 +59,7 @@ Example
 var mySay= new Say({
   label: '<p>Something to say</p>',
   ready: function(e) {
-    e.innerHtml = '<div>I will replace everything in this say bubble.</div>'
+    e.innerHTML = '<div>I will replace everything in this say bubble.</div>'
   }
 })
 ```
