@@ -41,6 +41,19 @@ Optional String. HTML (xss filtered) to display in the button.  No button if fal
 ### onClick
 Optional Function. Called when button is clicked.  Notification is removed.
 
+### ready
+Optional Function. Called when notification has been rendered and is ready.  Passes notification's element to function.
+
+Example
+```js
+var myNotification = new Notification({
+  title: 'A title',
+  ready: function(e) {
+    e.innerHtml = '<div>I will replace everything in this notification.</div>'
+  }
+})
+```
+
 ## Constructor Methods
 
 ### Timer.getAll()
