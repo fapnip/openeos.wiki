@@ -71,6 +71,12 @@ Adds a function that will be called only one time the next time the page changes
 ### pages.removeOnNextPageChange(function)
 Removes a function that would have been called next time the page changes.
 
+### pages.addOnNextImage(function)
+Adds a function that will be called only one time next time the image changes
+
+### pages.removeOnNextImage(function)
+Removes a function that would have been called next time the image changes.
+
 ### pages.fullHeightImage([boolean])
 Get or set the current fullHeightImage setting.
 
