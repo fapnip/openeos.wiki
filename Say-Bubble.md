@@ -52,7 +52,7 @@ Optional String.  HTML background color of bubble.
 Optional String.  'left', 'center', 'right'.  Default: 'center'
 
 ### ready
-Optional Function. Called when say bubble has been rendered and is ready.  Passes bubble's element to function.
+Optional Function. Called when say bubble has been rendered and is ready.  Passes bubble's abstracted [HTMLElement](https://developer.mozilla.org/en-US/docs/Web/API/HTMLElement) to function.
 
 Example
 ```js
