@@ -49,7 +49,7 @@ Example
 var myNotification = new Notification({
   title: 'A title',
   ready: function(e) {
-    e.innerHtml = '<div>I will replace everything in this notification.</div>'
+    e.innerHTML = '<div>I will replace everything in this notification.</div>'
   }
 })
 ```
