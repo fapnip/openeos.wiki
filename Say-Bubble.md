@@ -71,3 +71,7 @@ Get or set the option's label
 
 ### color([string])
 Get or set the option's color
+
+### getElement()
+Get say bubble's abstracted [HTMLElement](https://developer.mozilla.org/en-US/docs/Web/API/HTMLElement).
+(Note:  Not all standard HTMLElement methods and properties are available, but many are.)
