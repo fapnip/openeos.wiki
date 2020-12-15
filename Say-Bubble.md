@@ -51,6 +51,19 @@ Optional String.  HTML background color of bubble.
 ### align
 Optional String.  'left', 'center', 'right'.  Default: 'center'
 
+### ready
+Optional Function. Called when notification has been rendered and is ready.  Passes notification's element to function.
+
+Example
+```js
+var mySay= new Say({
+  label: '<p>Something to say</p>',
+  ready: function(e) {
+    e.innerHtml = '<div>I will replace everything in this say bubble.</div>'
+  }
+})
+```
+
 ## Instance Methods
 
 ### label([string])
