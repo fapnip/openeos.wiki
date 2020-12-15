@@ -75,3 +75,8 @@ Update the button label for the notification
 
 ### setTitle()
 Update the title for the notification
+
+### getElement()
+Get notification's abstracted [HTMLElement](https://developer.mozilla.org/en-US/docs/Web/API/HTMLElement).
+(Note:  Not all standard HTMLElement methods and properties are available, but many are.)
+
