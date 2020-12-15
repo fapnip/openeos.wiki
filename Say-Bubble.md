@@ -52,7 +52,7 @@ Optional String.  HTML background color of bubble.
 Optional String.  'left', 'center', 'right'.  Default: 'center'
 
 ### ready
-Optional Function. Called when notification has been rendered and is ready.  Passes notification's element to function.
+Optional Function. Called when say bubble has been rendered and is ready.  Passes bubble's element to function.
 
 Example
 ```js
