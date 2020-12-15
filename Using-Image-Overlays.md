@@ -46,7 +46,7 @@ Put the following in an EVAL Action at the point where you'd like to display you
   })
   
   pages.addOnNextImage(function(){
-    // Remove my overlay when the images changes
+    // Remove my overlay when the image changes
     myOverlay.remove()
   })
 
