@@ -26,9 +26,6 @@ Required Number.  Number of times to play the sound before stopping.  0 = forver
 ### volume
 Optional Number. Volume level between 0 and 1
 
-### onContinue
-Optional Function. Called when all loops have completed.
-
 ## Constructor Methods
 
 ### Sound.get(id)
