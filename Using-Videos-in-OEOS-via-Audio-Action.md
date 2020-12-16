@@ -45,4 +45,4 @@ And then finally:
 `file:placeholder.mp3+(|oeos:%5B%22https%3A%2F%2Fthumbs.gfycat.com%2FOldThirstyAmericancicada-mobile.mp4%22%2C%22https%3A%2F%2Fthumbs.gfycat.com%2FBossyShockingIncatern-mobile.mp4%22%5D)`
 
 
-Note:  If using an `oeos-video` in an EOS audio action, the audio action's `"Continue across pages"` switch takes on a different meaning in OEOS.  If on, the video will play asynchronously, moving on to the next action as soon as the video starts.  If off, the video will display synchronously, moving on to the next action after the video completes.
+**Note:**  If using an `oeos-video` in an EOS audio action, the audio action's `"Continue across pages"` switch takes on a different meaning in OEOS.  If on, the video will play asynchronously, moving on to the next action as soon as the video starts.  If off, the video will display synchronously, moving on to the next action after the video completes.
