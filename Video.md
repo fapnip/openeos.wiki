@@ -4,7 +4,7 @@ Example:
 ```js
 // Create and play a new video
 var myVideo = new Video({
-  locator: "https://thumbs2.redgifs.com/HandyMedicalGermanspaniel-mobile.mp4",
+  locator: "https://thumbs.gfycat.com/OldThirstyAmericancicada-mobile.mp4",
   loops: 1, // Play once
   onContinue:  function() {
     new Say({label: 'Did you like that?'})
