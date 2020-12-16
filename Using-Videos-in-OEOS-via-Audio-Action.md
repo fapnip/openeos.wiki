@@ -1,6 +1,6 @@
 The EOS editor on milovana.com only supports uploading JPEG images and MP3 files.   
 
-To use short (up to 60 second) videos, you'll need to upload them to https://www.redgifs.com or https://gfycat.com/.
+To use short (up to 60 second) videos, you'll need to upload them to https://www.redgifs.com or https://gfycat.com.
 
 Because EOS has no native support for videos, OEOS allows you to hack them in to an EOS Audio Action's locator string, or link to them directly in script using [`new Video(...)`](Video)
 
