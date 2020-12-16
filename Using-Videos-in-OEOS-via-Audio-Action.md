@@ -10,7 +10,7 @@ Because EOS has no native support for videos, OEOS allows you to hack them in to
 
 2. Now, add an Audio action to your tease and select that placeholder.mp3 file.
 
-3. [URL encode](https://meyerweb.com/eric/tools/dencoder/) the direct link to your gfycat.com image.   
+3. [URL encode](https://meyerweb.com/eric/tools/dencoder/) the direct link to your redgifs.com or gfycat.com video.   
 
    For example:
 
