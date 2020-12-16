@@ -1,6 +1,6 @@
 **Create and play new mp3**
 
-**NOTE:** Unless the sound being referenced by ID or locator has already been preloaded, all `new Sound({...})` expressions, including preloads, must always immediately follow a user input action -- like in a click listener function, after a paused say, choice, etc.  **You will have issues if you do not strictly follow this!**
+**NOTE:** Unless the sound being referenced by ID or locator has already been preloaded, all `new Sound({...})` expressions, including preloads, must always immediately follow a user input action -- like in your Init Script, in a click listener function, after a paused say, choice, etc.  **You will have issues if you do not strictly follow this!**
 
 Example:
 ```js
