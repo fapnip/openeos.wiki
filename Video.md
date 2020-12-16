@@ -35,6 +35,13 @@ Optional Number. Volume level between 0 and 1
 ### onContinue
 Optional Function. Called when all loops have completed.
 
+### preload
+Optional Function or Boolean.
+
+If set `true`, will begin preload of video.  And subsequent navigation (`pages.goto(...)`) will be paused until preload completes.
+
+If set to a function, function will be called when preload completes, and subsequent navigation (`pages.goto(...)`) will be paused until preload completes.
+
 ## Constructor Methods
 
 ### Video.get(id)
@@ -53,5 +60,8 @@ Pause given video
 
 ### play()
 Play given video
+
+### getElement()
+Returns abstraced HTMLVideoElement
 
 [TODO: Add other methods]
