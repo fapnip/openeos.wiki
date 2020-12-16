@@ -28,6 +28,13 @@ Required Number.  Number of times to play the sound before stopping.  0 = forver
 ### volume
 Optional Number. Volume level between 0 and 1
 
+### preload
+Optional Function or Boolean.
+
+If set `true`, will begin preload of audio.  Subsequent navigation (`pages.goto(...)`) will be paused until preload completes.
+
+If set to a function, function will be called when preload completes, and subsequent navigation (`pages.goto(...)`) will be paused until preload completes.
+
 ## Constructor Methods
 
 ### Sound.get(id)
