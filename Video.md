@@ -1,6 +1,6 @@
 **Create and play new video instance**
 
-**NOTE:** Unless the video being referenced by ID or locator has already been preloaded, all `new Video({...})` expressions, including preloads, must always immediately follow a user input action -- like in a click listener function, after a paused say, etc.  **You will have issues if you do not strictly follow this!**
+**NOTE:** Unless the video being referenced by ID or locator has already been preloaded, all `new Video({...})` expressions, including preloads, must always immediately follow a user input action -- like in a click listener function, after a paused say, choice, etc.  **You will have issues if you do not strictly follow this!**
 
 Example:
 ```js
