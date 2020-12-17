@@ -4,6 +4,8 @@ To use short (up to 60 second) videos, you'll need to upload them to https://www
 
 Because EOS has no native support for videos, OEOS allows you to hack them in to an EOS Audio Action's locator string, or link to them directly in script using [`new Video(...)`](Video)
 
+**Warning:**  All Audio and Video actions in OEOS are pre-buffered when the tease starts.   Be mindful of how many you use!  (I you'd like to control preload behavior, use the [`Sound`](Sound) and [`Video`](Video) objects.)
+
 **To create a link to a video:**
 
 1. Upload a simple placeholder.mp3 to EOS' file area. Can be a sound of anything and named anything.
