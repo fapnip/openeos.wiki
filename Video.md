@@ -1,6 +1,9 @@
 **Create and play new video instance**
 
-**NOTE:** Unless the video being referenced by ID or locator has already been preloaded, all `new Video({...})` expressions, including preloads, must always immediately follow a user input action -- like in your Init Script, in a click listener function, after a paused say, choice, etc.  **You will have issues if you do not strictly follow this!**
+**Notes:** 
+* Unless the video being referenced by ID or locator has already been preloaded, all `new Video({...})` expressions, including preloads, must always immediately follow a user input action -- like in your Init Script, in a click listener function, after a paused say, choice, etc.  **You will have issues if you do not strictly follow this!**
+
+* OEOS hides all controls for video playing.  The tease script is responsible for controlling volume/pause/play/seek of the video.
 
 Example:
 ```js
