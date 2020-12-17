@@ -46,3 +46,5 @@ And then finally:
 
 
 **Note:**  If using an `oeos-video` in an EOS audio action, the audio action's `"Continue across pages"` switch takes on a different meaning in OEOS.  If on, the video will play asynchronously, moving on to the next action as soon as the video starts.  If off, the video will display synchronously, moving on to the next action after the video completes.
+
+**Issues:** Pages that contain the oeos-video hack should not be linked to directly from the start page, or from any page that you would like to keep compatible with the standard EOS player.  EOS' preloader seems to choke on audio locators with extended matching. 
