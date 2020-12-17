@@ -100,6 +100,9 @@ Pause given video
 ### play()
 Play given video
 
+### seek([float])
+Get or set the current playback position, in seconds.  (Floating point value.  13.5 would be 13 and a half seconds.)
+
 ### getElement()
 Returns abstracted [HTMLVideoElement](https://developer.mozilla.org/en-US/docs/Web/API/HTMLVideoElement) for given video instance.
 
