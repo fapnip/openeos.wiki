@@ -62,6 +62,8 @@ Pause given video
 Play given video
 
 ### getElement()
-Returns abstraced HTMLVideoElement
+Returns abstracted [HTMLVideoElement](https://developer.mozilla.org/en-US/docs/Web/API/HTMLVideoElement) for given video instance.
+
+Note: Some properties and methods may be unavailable.
 
 [TODO: Add other methods]
