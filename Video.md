@@ -13,6 +13,42 @@ var myVideo = new Video({
   }
 })
 ```
+
+Preload for Next Page Example:
+```js
+// Create and preload new video -- will not play until myVideo.play() is called
+// myVideo.play() should not be called until next page is loaded, else video will probably not be preloaded
+var myVideo = new Video({
+  locator: "https://thumbs.gfycat.com/OldThirstyAmericancicada-mobile.mp4",
+  loops: 1, // Play once
+  preload: true
+})
+
+```
+
+Preload then do something example:
+```js
+// Create and preload new video, prompt for action one preloaded
+var myVideo = new Video({
+  locator: "https://thumbs.gfycat.com/OldThirstyAmericancicada-mobile.mp4",
+  loops: 1, // Play once
+  preload: function() {
+    new Choice({
+      options: {
+        label: 'Ready to play?',
+        onSelect: function () {
+          myVideo.play()
+        }
+      }
+    })
+  },
+  onContinue:  function() {
+    new Say({label: 'Did you like that?'})
+  }
+})
+
+```
+
 # Video
 
 ## Constructor Options
