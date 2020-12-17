@@ -23,7 +23,7 @@ setTimeout(function() {myNotification.setTitle('A better Title')}, 1500)
 ## Constructor Options
 
 ### id
-Optional String. Id to to use with Notification.get(id)
+Optional String. Id to use with Notification.get(id)
 
 ### title
 Optional String. HTML (xss filtered) to display in the bubble.  No title if falsy.
