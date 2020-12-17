@@ -64,6 +64,6 @@ Play given video
 ### getElement()
 Returns abstracted [HTMLVideoElement](https://developer.mozilla.org/en-US/docs/Web/API/HTMLVideoElement) for given video instance.
 
-Note: Some properties and methods may be unavailable.
+Note: Some native properties and methods for the abstracted HTMLVideoElement may be unavailable, but many are.
 
 [TODO: Add other methods]
