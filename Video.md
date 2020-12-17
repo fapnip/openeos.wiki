@@ -18,7 +18,7 @@ var myVideo = new Video({
 ## Constructor Options
 
 ### id
-Optional String. Id to to use with Video.get(id)
+Optional String. Id to use with Video.get(id)
 
 ### locator
 Required String. Valid URL to video. 
