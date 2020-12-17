@@ -17,7 +17,7 @@ setTimeout(function() {mySound.stop()}, 5000)
 ## Constructor Options
 
 ### id
-Optional String. Id to to use with Sound.get(id)
+Optional String. Id to use with Sound.get(id)
 
 ### locator
 Required String. Valid EOS locator for sound file
