@@ -54,4 +54,13 @@ Pause given sound
 ### play()
 Play given sound
 
+### setDoAt(seconds, function)
+Execute a function at a given time in the sound.
+
+**seconds**:  Required.  Floating point value of number of second into the audio playback the function should execute.
+**function**: Required.  The function you wish to execute the given time.
+
+### clearDoAt()
+Remove all doAt functions that have been set via setDoAt.
+
 [TODO: Add other methods]
