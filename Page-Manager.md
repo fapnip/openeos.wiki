@@ -27,6 +27,11 @@ Get or set the current hideBubbles setting.
 
 If set, bubbles will not be displayed.
 
+### pages.skipNextBubbleClear([boolean])
+Get or set the current skipNextBubbleClear setting.
+
+If set, bubbles will not be cleared next time the page change and skipNextBubbleClear will then be un-set.
+
 ### pages.getImage()
 Get the current image object
 
