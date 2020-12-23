@@ -5,6 +5,8 @@
 
 * OEOS hides all controls for video playing.  The tease script is responsible for controlling volume/pause/play/seek of the video.
 
+* Only supports video links from gfycat.com and redgif.com
+
 Example:
 ```js
 // Create and play a new video
