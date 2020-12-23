@@ -1,6 +1,6 @@
 ## Teases that use OEOS 
 
-(Note:  To download tease scripts, right click "tease script" links and select "Save link as...".  Import the downloaded file in a new EOS tease using the "restore" option in the EOS editor.)
+(Note:  To download tease scripts, right click "tease script" links and select "Save link as...".  Import the downloaded file in a new EOS tease using the "restore" option in the [EOS editor](https://milovana.com/eos/editor).  If you need a Milovana account, [request one](https://www.reddit.com/r/Milovana/comments/i9kwfy/invite_code_thread/).)
 
 * [Original Open EOS Player Demo](https://oeos.ml/?id=47874&key=b74c174e2a) by fapnip  (NSFW) [Tease Script](https://milovana.com/webteases/geteosscript.php?id=47874&key=b74c174e2a)
 * [Dynamic Censor Demo (DOM abstraction/CSS)](https://oeos.ml/?id=48073&key=e893ae8fa5) by fapnip  (NSFW) [Tease Script](https://milovana.com/webteases/geteosscript.php?id=48073&key=e893ae8fa5)
