@@ -8,7 +8,7 @@ To play your EOS teases on OEOS, for now you can use the preview player:
 
 `https://oeos.ml/?id=[your tease id]&key=[your tease key, if any]`
 
-(The URL of the OEOS player may change if/when it gets a permanent home.)
+(The URL of the OEOS player will change if/when it gets a permanent home.)
 
 OpenEOS, and this Wiki, are currently under heavy development.  Expect changes.
 
