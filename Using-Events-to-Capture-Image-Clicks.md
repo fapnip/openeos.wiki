@@ -44,5 +44,5 @@ Put the following in an Eval Action at the point where you'd like to capture cli
     pages.removeEventListener('image-click', myImageClickHandler)
   })
 
-}())
+})()
 ```
