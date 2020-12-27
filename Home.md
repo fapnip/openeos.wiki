@@ -16,7 +16,7 @@ OpenEOS, and this Wiki, are currently under heavy development.  Expect changes.
 
 ## Getting started
 
-1. **Look at the index of this Wiki, and find a subject that interests you.** 
+1. **Import [one of the existing OEOS demos](~-OEOS-Tease-List) into your own tease in Milovana's [EOS editor](https://milovana.com/eos/editor), and play around with it.**
 
 2. **Have a look at these examples:**
  * [Using GIFs in OEOS via Image Action](Using-GIFs-in-OEOS-via-Image-Action)
@@ -25,7 +25,7 @@ OpenEOS, and this Wiki, are currently under heavy development.  Expect changes.
  * [Using OEOS Stylesheets (CSS)](Using-OEOS-Stylesheets-(CSS))
  * [Using Videos in OEOS via Audio Action](https://github.com/fapnip/openeos/wiki/Using-Videos-in-OEOS-via-Audio-Action)
 
-3. **Import [one of the existing OEOS demos](~-OEOS-Tease-List) into your own tease in Milovana's [EOS editor](https://milovana.com/eos/editor), and play around with it.**
+3. **Look at the index of this Wiki, and find a subject that interests you.** 
 
 ## Contributing
 **If you'd like to see development of OEOS continue, please show your support by:**
