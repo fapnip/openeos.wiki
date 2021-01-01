@@ -1,6 +1,6 @@
 ## About
 
-OpenEOS (OEOS) is an open source implementation of the EOS tease player from Milovana.com, with more features than the original EOS player.
+OpenEOS (OEOS) is an open source implementation of the EOS tease player from Milovana.com, with more features and greater flexibility than the original EOS player.
 
 OEOS is forward looking.  Unlike standard EOS, it does not make any attempt to support legacy browsers (Internet Explorer, older versions of Safari, etc.)
 
