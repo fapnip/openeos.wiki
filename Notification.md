@@ -56,11 +56,11 @@ var myNotification = new Notification({
 
 ## Constructor Methods
 
-### Timer.getAll()
+### Notification.getAll()
 Return array of all active notification ids
 
-### Timer.get(string)
-Return timer instance for given id
+### Notification.get(string)
+Return notification instance for given id
 
 ## Instance Methods
 
