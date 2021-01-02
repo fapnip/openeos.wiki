@@ -35,9 +35,3 @@ OpenEOS, and this Wiki, are currently under heavy development.  Expect changes.
 * Contributing code to the project via pull requests.
 * Contributing an icon for OpenEOS and/or loading indicator animation. (The feather currently used is borrowed from feathericons.com.  License seems to allow it, but...)
 * Help maintain this Wiki.
-
-## Special Thanks
-* [Triple Alfa](https://milovana.com/forum/memberlist.php?mode=viewprofile&u=2235) for being the first to step forward and help test OpenEOS.
-* [notSafeForDev](https://milovana.com/forum/memberlist.php?mode=viewprofile&u=108026) for [contributing a user script](https://milovana.com/forum/viewtopic.php?p=291975#p291975) to help Milovana's EOS editor work a little more cleanly with OpenEOS.
-* [Darigaaz](https://milovana.com/forum/memberlist.php?mode=viewprofile&u=108311), [zpigz](https://milovana.com/forum/memberlist.php?mode=viewprofile&u=109028) and others who are among the first to contribute bug reports and/or attempt development of an OpenEOS tease.
-* Many others that have expressed interest in this project's continued development.  Thanks!
