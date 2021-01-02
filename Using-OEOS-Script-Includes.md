@@ -16,4 +16,5 @@ var myGlobalFunction = function() {
 * Includes are executed in alphabetical page order, then in EVAL action order within the given page.  (For example, an include in a page with a name starting with "a" will execute before an include with a page starting with "s".)
 * It is best to place includes in pages that are not otherwise accessed.  (You never goto the page.)
 
+The [Dynamic Censor Demo](~-OEOS-Tease-List) has an example of how to use this feature in its `x-js-censor-script` page. 
 
