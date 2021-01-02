@@ -12,6 +12,6 @@ var myGlobalFunction = function() {
 }
 ```
 
-**Note:** Includes are executed in alphabetical page order, then in EVAL action order within the given page.  (For example, an include in a page starting with "a" will execute before an include with a page starting with "s".)
+**Note:** Includes are executed in alphabetical page order, then in EVAL action order within the given page.  (For example, an include in a page with a name starting with "a" will execute before an include with a page starting with "s".)
 
 
