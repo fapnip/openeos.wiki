@@ -25,6 +25,7 @@ OpenEOS, and this Wiki, are currently under heavy development.  Expect changes.
  * [Using Events to Capture Image Clicks](Using-Events-to-Capture-Image-Clicks)
  * [Using Image Overlays](Using-Image-Overlays)
  * [Using OEOS Stylesheets (CSS)](Using-OEOS-Stylesheets-(CSS))
+ * [Using OEOS Script Includes](Using-OEOS-Script-Includes)
  * [Using Videos in OEOS via Audio Action](https://github.com/fapnip/openeos/wiki/Using-Videos-in-OEOS-via-Audio-Action)
 
 3. **Look at the index of this Wiki, and find a subject that interests you.** 
