@@ -2,9 +2,7 @@ EOS doesn't have any way to easily include global javascript, requiring you to g
 
 OpenEOS allows you to mark any EVAL action in any page as a global script include.  If the EVAL action contains `//--oeos-js-include`, the EVAL action will be executed once on tease start.  **It will not be executed again, even if the page the EVAL is contained within is displayed.**
 
-**Example of how to include additional global Init Scripts from page EVALs**
-
-Put the following in an EVAL action in any page.  The JavaScript in the EVAL will be loaded upon tease start, before the Init Script:
+**Example:** Put the following in an EVAL action in any page.  The JavaScript in the EVAL will be loaded upon tease start, before the Init Script:
 ```js
 //--oeos-js-include
 var myGlobalFunction = function() {
