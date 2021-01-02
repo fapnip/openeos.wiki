@@ -96,6 +96,8 @@ Preloads an image using the given locator
 ### pages.oeosVersion([version])
 Returns the current version, or -1, 0 or 1 if supplied version is less than, equal to, or greater than current version.
 
+The [Dynamic Censor Demo](~-OEOS-Tease-List) has an example of how to use this feature in its `start` page. 
+
 ### pages.barColor([htmlColor])
 Gets or sets the color of the top navigation bar of the page
 
