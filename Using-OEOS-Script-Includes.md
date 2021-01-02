@@ -6,7 +6,7 @@ OpenEOS allows you to mark any EVAL action in any page as a global script includ
 ```js
 //--oeos-js-include
 var myGlobalFunction = function() {
-  console.log('This global function was included on script start')
+  console.log('This global function was included on test start')
 }
 ```
 
