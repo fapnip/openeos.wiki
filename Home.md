@@ -6,17 +6,16 @@ OEOS is forward looking.  Unlike standard EOS, it does not make any attempt to s
 
 To create your own teases that can be played by OEOS, you'll need to use the [EOS editor](https://milovana.com/eos/editor) at milovana.com.  (If you need an account at Milovana, you can [request one](https://www.reddit.com/r/Milovana/comments/i9kwfy/invite_code_thread/).)
 
- **Note:**  The tease preview in Milovana's EOS editor will not work for OpenEOS teases.
-
 To play your EOS teases on OEOS, for now you can use the preview player:
 
 `https://oeos.ml/?id=[your tease id]&key=[your tease key, if any]`
 
 (You'll find your tease id and key in Milovana's EOS editor under the "Share" link.)
 
-**Note:** The URL of the OEOS player will change if/when it gets a permanent home.
-
-OpenEOS, and this Wiki, are currently under heavy development.  Expect changes.
+**Notes:** 
+* The tease preview in Milovana's EOS editor will not work for OpenEOS teases.
+* The URL of the OEOS player will change if/when it gets a permanent home.
+* OpenEOS, and this Wiki, are currently under heavy development.  Expect changes.
 
 ## Getting started
 
