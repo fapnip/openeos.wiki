@@ -11,7 +11,7 @@ https://milovana.com/eos/editor
 Thanks to Milovana user ["notSafeForDev"](https://milovana.com/forum/memberlist.php?mode=viewprofile&u=108026), you can extend the functionality of Milovana's EOS editor via users scripts to help make the use some of OpenEOS's features a little easier.
 
 **To install the OpenEOS Editor Extensions user script:**
-1. You must use Chrome or Edge (Firefox will not work correctly.)
+1. You must use Chrome or Edge (Firefox may not work correctly.)
 2. Install the [Violentmonkey Browser Extension](https://violentmonkey.github.io/get-it)
 3. Install the [OpenEOS Editor Extensions user script](https://openuserjs.org/scripts/fapnip/OpenEOS_Editor_Extensions)
 
