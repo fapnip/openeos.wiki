@@ -4,7 +4,7 @@ OpenEOS (OEOS) is an open source implementation of the EOS tease player from Mil
 
 OEOS is forward looking.  Unlike standard EOS, it does not make any attempt to support legacy browsers (Internet Explorer, older versions of Safari, etc.)
 
-To create your own teases that can be played by OEOS, you'll need to use the [EOS editor](https://milovana.com/eos/editor) at milovana.com.  (If you need an account at Milovana, you can [request one](https://www.reddit.com/r/Milovana/comments/i9kwfy/invite_code_thread/).)
+To create your own teases that can be played by OEOS, you'll need to use the [EOS editor](Using-Milovana's-EOS-Editor) at milovana.com.  (If you need an account at Milovana, you can [request one](https://www.reddit.com/r/Milovana/comments/i9kwfy/invite_code_thread/).)
 
 To play your EOS teases on OEOS, for now you can use the preview player:
 
@@ -19,7 +19,7 @@ To play your EOS teases on OEOS, for now you can use the preview player:
 
 ## Getting started
 
-1. **Import [one of the existing OEOS demos](~-OEOS-Tease-List) into your own tease in Milovana's [EOS editor](https://milovana.com/eos/editor), and play around with it.**
+1. **Import [one of the existing OEOS demos](~-OEOS-Tease-List) into your own tease in Milovana's [EOS editor](Using-Milovana's-EOS-Editor), and play around with it.**
 
 2. **Have a look at these examples:**
  * [Using GIFs in OEOS via Image Action](Using-GIFs-in-OEOS-via-Image-Action)
