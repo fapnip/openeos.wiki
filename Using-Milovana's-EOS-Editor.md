@@ -8,7 +8,7 @@ https://milovana.com/eos/editor
 * The tease preview in Milovana's EOS editor will not work for OpenEOS teases.
 
 ### Adding OpenEOS Editor Extensions
-Thanks to help from Milovana user ["notSafeForDev"](https://milovana.com/forum/memberlist.php?mode=viewprofile&u=108026), you can extend the functionality of Milovana's EOS editor via users scripts to help make the use some of OpenEOS's features a little easier.
+Thanks to help from Milovana user ["notSafeForDev"](https://milovana.com/forum/memberlist.php?mode=viewprofile&u=108026), you can extend the functionality of Milovana's EOS editor via users scripts to help make using some of OpenEOS's features a little easier.
 
 **To install the OpenEOS Editor Extensions:**
 1. You must use Chrome or Edge (Firefox may not work correctly.)
