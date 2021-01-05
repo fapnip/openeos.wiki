@@ -1,0 +1,21 @@
+### Accessing Milovana's EOS editor
+To create your own teases that can be played by OpenEOS, you'll need to use the [EOS editor](https://milovana.com/eos/editor) at milovana.com.  (If you need an account at Milovana, you can [request one](https://www.reddit.com/r/Milovana/comments/i9kwfy/invite_code_thread/).)
+
+The EOS editor is here:
+https://milovana.com/eos/editor
+
+**Notes:** 
+* The tease preview in Milovana's EOS editor will not work for OpenEOS teases.
+
+### Making Milovana's EOS editor a little easier to use with OpenEOS
+Thanks to Milovana user ["notSafeForDev"](https://milovana.com/forum/memberlist.php?mode=viewprofile&u=108026), you can extend the functionality of Milovana's EOS editor via users scripts to help make the use some of OpenEOS's features a little easier.
+
+**To install the OpenEOS Editor Extensions user script:**
+1. You must use Chrome or Edge (Firefox will not work correctly.)
+2. Install the [Violentmonkey Browser Extension](https://violentmonkey.github.io/get-it)
+3. Install the [OpenEOS Editor Extensions user script](https://openuserjs.org/scripts/fapnip/OpenEOS_Editor_Extensions)
+
+After installing the [OpenEOS Editor Extensions user script](https://openuserjs.org/scripts/fapnip/OpenEOS_Editor_Extensions), you will now be able to:
+* More easily link to animated GIFs from imgbb.com in an Image action, after first selecting a placeholder jpg image.
+* Get click coordinates from images for use with image click events. (Just click the image preview in the EOS editor.)
+* Easily get an OpenEOS player URL for your tease from the Share via link area in the EOS editor. 
