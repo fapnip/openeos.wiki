@@ -18,7 +18,7 @@ To play your EOS teases on OEOS, for now you can use the preview player:
 * OpenEOS, and this Wiki, are currently under heavy development.  Expect changes.
 
 ## Getting started
-1. **Make sure you can access Milovana's [EOS editor](Using-Milovana's-EOS-Editor), and install the [OpenEOS Editor Extensions](Using-Milovana%27s-EOS-Editor#making-milovanas-eos-editor-a-little-easier-to-use-with-openeos).**
+1. **Make sure you can access Milovana's [EOS editor](Using-Milovana's-EOS-Editor), and, optionally, install the [OpenEOS Editor Extensions](Using-Milovana%27s-EOS-Editor#making-milovanas-eos-editor-a-little-easier-to-use-with-openeos).**
 
 2. **Import [one of the existing OEOS demos](~-OEOS-Tease-List) into your own tease in Milovana's [EOS editor](Using-Milovana's-EOS-Editor), and play around with it.**
 
