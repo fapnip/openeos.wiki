@@ -17,5 +17,6 @@ Thanks to help from Milovana user ["notSafeForDev"](https://milovana.com/forum/m
 
 After installing the [OpenEOS Editor Extensions user script](https://openuserjs.org/scripts/fapnip/OpenEOS_Editor_Extensions), you will now be able to:
 * More easily [link to animated GIFs from imgbb.com](Using-GIFs-in-OEOS-via-Image-Action) in an Image action, after first selecting a placeholder jpg image.
+* See preview of animated GIFs while editing Image actions.
 * Get click coordinates from images for use with image click events. (Just click the image preview in the EOS editor.)
 * Easily get an OpenEOS player URL for your tease from the Share via link area in the EOS editor. 
