@@ -2,7 +2,7 @@ The EOS editor on milovana.com only supports uploading JPEG images and MP3 files
 
 To use GIF, WEBP, or any other non-jpeg image format in OEOS, you'll need to upload them to https://imgbb.com or https://freeimage.host and then link them by hand in an EOS Image Action's locator string, or link to them directly in script using [`pages.setImage`](Page-Manager#pagessetimagelocator-onload-onerror)
 
-(To simplify the below process, you can install the [OpenEOS Editor Extensions](Using-Milovana's-EOS-Editor#making-milovanas-eos-editor-a-little-easier-to-use-with-openeos).  If using the Editor Extensions, you can simply select a placeholder JPEG, then paste in your i.ibb.co URL.  No need to encode, etc.)
+(To simplify the below process, you can install the [OpenEOS Editor Extensions](Using-Milovana's-EOS-Editor#adding-openeos-editor-extensions).  If using the Editor Extensions, you can simply select a placeholder JPEG, then paste in your i.ibb.co URL.  No need to encode, etc.)
 
 **To create a link to a non JPEG in EOS:**
 
