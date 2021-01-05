@@ -18,10 +18,11 @@ To play your EOS teases on OEOS, for now you can use the preview player:
 * OpenEOS, and this Wiki, are currently under heavy development.  Expect changes.
 
 ## Getting started
+1. **Make sure you can access Milovana's [EOS editor](Using-Milovana's-EOS-Editor), and install the [OpenEOS Editor Extensions](Using-Milovana%27s-EOS-Editor#making-milovanas-eos-editor-a-little-easier-to-use-with-openeos).**
 
-1. **Import [one of the existing OEOS demos](~-OEOS-Tease-List) into your own tease in Milovana's [EOS editor](Using-Milovana's-EOS-Editor), and play around with it.**
+2. **Import [one of the existing OEOS demos](~-OEOS-Tease-List) into your own tease in Milovana's [EOS editor](Using-Milovana's-EOS-Editor), and play around with it.**
 
-2. **Have a look at these examples:**
+3. **Have a look at these examples:**
  * [Using GIFs in OEOS via Image Action](Using-GIFs-in-OEOS-via-Image-Action)
  * [Using Events to Capture Image Clicks](Using-Events-to-Capture-Image-Clicks)
  * [Using Image Overlays](Using-Image-Overlays)
@@ -29,7 +30,7 @@ To play your EOS teases on OEOS, for now you can use the preview player:
  * [Using OEOS Script Includes](Using-OEOS-Script-Includes)
  * [Using Videos in OEOS via Audio Action](https://github.com/fapnip/openeos/wiki/Using-Videos-in-OEOS-via-Audio-Action)
 
-3. **Look at the index of this Wiki, and find a subject that interests you.** 
+4. **Look at the index of this Wiki, and find a subject that interests you.** 
 
 ## Contributing
 **If you'd like to see development of OEOS continue, please show your support by:**
