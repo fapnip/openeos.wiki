@@ -21,4 +21,4 @@ Thanks to help from Milovana user ["notSafeForDev"](https://milovana.com/forum/m
 * Get click coordinates from images for use with image click events. (Just click the image preview in the EOS editor.)
 * Easily get an OpenEOS player URL for your tease from the Share via link area in the EOS editor. 
 
-Note:  Remember to check the user script for updates from time to time.  To update, just install it again.
+Remember to check the user script for updates from time to time.  To update, just install it again.
