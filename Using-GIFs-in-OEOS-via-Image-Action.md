@@ -8,7 +8,7 @@ To use GIF, WEBP, or any other non-jpeg image format in OEOS, you'll need to upl
 
 1. Upload a simple placeholder.jpg to EOS' file area. Can be an image of anything and named anything.
 
-2. Now, add an Image action to your tease and select that placeholder.jpg file.
+2. Now, add an Image action to your tease and select that placeholder.jpg file. (Must be from files, not a gallery.)
 
 3. [URL encode](https://meyerweb.com/eric/tools/dencoder/) the direct link to your imgbb.com image.   
 
