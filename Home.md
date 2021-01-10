@@ -21,7 +21,7 @@ To play your EOS teases on OEOS, for now you can use the preview player:
 ## Getting started
 1. **Make sure you can access Milovana's [Eos editor](Using-Milovana's-EOS-Editor), and, optionally, install the [OpenEOS Editor Extensions](Using-Milovana%27s-EOS-Editor#making-milovanas-eos-editor-a-little-easier-to-use-with-openeos).**
 
-2. **Import [one of the existing OEOS demos](~-OEOS-Tease-List) into your own tease in Milovana's [EOS editor](Using-Milovana's-EOS-Editor), and play around with it.**
+2. **Import [one of the existing OEOS demos](~-OEOS-Tease-List) into your own tease in Milovana's [Eos editor](Using-Milovana's-EOS-Editor), and play around with it.**
 
 3. **Have a look at these examples:**
  * [Using GIFs in OEOS via Image Action](Using-GIFs-in-OEOS-via-Image-Action)
