@@ -1,14 +1,14 @@
-The EOS editor on milovana.com only supports uploading JPEG images and MP3 files.   
+The Eos editor on milovana.com only supports uploading JPEG images and MP3 files.   
 
 To use short (up to 60 second) videos, you'll need to upload them to https://www.redgifs.com (NSFW) or https://gfycat.com.
 
-Because EOS has no native support for videos, OEOS allows you to hack them in to an EOS Audio Action's locator string, or link to them directly in script using [`new Video(...)`](Video)
+Because Eos has no native support for videos, OEOS allows you to hack them in to an EOS Audio Action's locator string, or link to them directly in script using [`new Video(...)`](Video)
 
 **Warning:**  All Audio and Video actions in OEOS are pre-buffered when the tease starts.   Be mindful of how many you use!  (If you'd like to control pre-buffer behavior, use the preload options in the [`Sound`](Sound) and [`Video`](Video) objects instead of EOS actions.)
 
 **To create a link to a video:**
 
-1. Upload a simple placeholder.mp3 to EOS' file area. Can be a sound of anything and named anything.
+1. Upload a simple placeholder.mp3 to Eos' file area. Can be a sound of anything and named anything.
 
 2. Now, add an Audio action to your tease and select that placeholder.mp3 file.
 
@@ -49,6 +49,6 @@ And then finally:
 
 **Notes:**  
 
-* If using an `oeos-video` in an EOS audio action, the audio action's `"Continue across pages"` switch takes on a different meaning in OEOS.  If on, the video will play asynchronously, moving on to the next action as soon as the video starts.  If off, the video will display synchronously, moving on to the next action after the video completes.
+* If using an `oeos-video` in an Eos audio action, the audio action's `"Continue across pages"` switch takes on a different meaning in OEOS.  If on, the video will play asynchronously, moving on to the next action as soon as the video starts.  If off, the video will display synchronously, moving on to the next action after the video completes.
 
 * OEOS hides all controls for video playing.  The tease script is responsible for controlling volume/pause/play/seek of the video.
