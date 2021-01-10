@@ -2,7 +2,7 @@ The Eos editor on milovana.com only supports uploading JPEG images and MP3 files
 
 To use short (up to 60 second) videos, you'll need to upload them to https://www.redgifs.com (NSFW) or https://gfycat.com.
 
-Because Eos has no native support for videos, OEOS allows you to hack them in to an EOS Audio Action's locator string, or link to them directly in script using [`new Video(...)`](Video)
+Because Eos has no native support for videos, OEOS allows you to hack them in to an Eos Audio Action's locator string, or link to them directly in script using [`new Video(...)`](Video)
 
 **Warning:**  All Audio and Video actions in OEOS are pre-buffered when the tease starts.   Be mindful of how many you use!  (If you'd like to control pre-buffer behavior, use the preload options in the [`Sound`](Sound) and [`Video`](Video) objects instead of EOS actions.)
 
