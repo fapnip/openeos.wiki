@@ -1,8 +1,8 @@
 ## About
 
-OpenEOS (OEOS) is an open source implementation of the excellent EOS tease player from Milovana.com, with more features and greater flexibility than the original EOS player.
+OpenEOS (OEOS) is an open source implementation of the excellent Eos tease player from Milovana.com, with more features and greater flexibility than the original EOS player.
 
-OEOS is forward looking.  Unlike standard EOS, it does not make any attempt to support legacy browsers (Internet Explorer, older versions of Safari, etc.)
+OEOS is forward looking.  Unlike standard Eos , it does not make any attempt to support legacy browsers (Internet Explorer, older versions of Safari, etc.)
 
 To create your own teases that can be played by OEOS, you'll need to use the [EOS editor](Using-Milovana's-EOS-Editor) at milovana.com.  (If you need an account at Milovana, you can [request one](https://www.reddit.com/r/Milovana/comments/i9kwfy/invite_code_thread/).)
 
@@ -10,15 +10,15 @@ To play your EOS teases on OEOS, for now you can use the preview player:
 
 `https://oeos.ml/?id=[your tease id]&key=[your tease key, if any]`
 
-(You'll find your tease id and key in Milovana's EOS editor under the "Share" link.)
+(You'll find your tease id and key in Milovana's Eos editor under the "Share" link.)
 
 **Notes:** 
-* The tease preview in Milovana's EOS editor will not work for OpenEOS teases.
+* The tease preview in Milovana's Eos editor will not work for OpenEOS teases.
 * The URL of the OEOS player will change if/when it gets a permanent home.
 * OpenEOS, and this Wiki, are currently under heavy development.  Expect changes.
 
 ## Getting started
-1. **Make sure you can access Milovana's [EOS editor](Using-Milovana's-EOS-Editor), and, optionally, install the [OpenEOS Editor Extensions](Using-Milovana%27s-EOS-Editor#making-milovanas-eos-editor-a-little-easier-to-use-with-openeos).**
+1. **Make sure you can access Milovana's [Eos editor](Using-Milovana's-EOS-Editor), and, optionally, install the [OpenEOS Editor Extensions](Using-Milovana%27s-EOS-Editor#making-milovanas-eos-editor-a-little-easier-to-use-with-openeos).**
 
 2. **Import [one of the existing OEOS demos](~-OEOS-Tease-List) into your own tease in Milovana's [EOS editor](Using-Milovana's-EOS-Editor), and play around with it.**
 
