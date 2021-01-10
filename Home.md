@@ -33,11 +33,12 @@ To play your Eos teases on OEOS, for now you can use the preview player:
 
 4. **Look at the index of this Wiki, and find a subject that interests you.** 
 
+5. **Get help on [Discord](https://discord.gg/WpfHuHwv2F) or [Milovana.com](https://milovana.com/forum/viewtopic.php?f=26&t=23558)**
+
 ## Contributing
 **If you'd like to see development of OEOS continue, please show your support by:**
 
 * Testing existing teases on it and contributing bug reports and/or feature requests in the [issues area](https://github.com/fapnip/openeos/issues).
-* Creating teases that use it and [letting fapnip know about it at Milovana.com](https://milovana.com/forum/viewtopic.php?f=2&t=23533) or adding it to the [OEOS Tease List](https://github.com/fapnip/openeos/wiki/~-OEOS-Tease-List) page.
+* Creating teases that use it and [letting fapnip know about it at Milovana.com](https://milovana.com/forum/viewtopic.php?f=26&t=23558) or on [Discord](https://discord.gg/WpfHuHwv2F).
 * Contributing code to the project via pull requests.
 * Contributing an icon for OpenEOS and/or loading indicator animation. (The feather currently used is borrowed from feathericons.com.  License seems to allow it, but...)
-* Help maintain this Wiki.
