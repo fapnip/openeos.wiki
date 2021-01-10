@@ -1,8 +1,11 @@
 ### Accessing Milovana's Eos editor
 To create your own teases that can be played by OpenEOS, you'll need to use the [Eos editor](https://milovana.com/eos/editor) at milovana.com.  (If you need an account at Milovana, you can [request one](https://www.reddit.com/r/Milovana/comments/i9kwfy/invite_code_thread/).)
 
-The EOS editor is here:
+The Eos editor is here:
 https://milovana.com/eos/editor
+
+A tutorial to get you started with Eos is here:
+https://milovana.com/forum/viewtopic.php?p=274834
 
 **Notes:** 
 * The tease preview in Milovana's Eos editor will not work for OpenEOS teases.
