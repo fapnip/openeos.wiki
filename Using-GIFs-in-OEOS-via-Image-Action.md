@@ -4,9 +4,9 @@ To use GIF, WEBP, or any other non-jpeg image format in OEOS, you'll need to upl
 
 (To simplify the below process, you can install the [OpenEOS Editor Extensions](Using-Milovana's-EOS-Editor#adding-openeos-editor-extensions).  If using the Editor Extensions, you can simply select a placeholder JPEG, then paste in your i.ibb.co URL.  No need to encode, etc.)
 
-**To create a link to a non JPEG in EOS:**
+**To create a link to a non JPEG in Eos:**
 
-1. Upload a simple placeholder.jpg to EOS' file area. Can be an image of anything and named anything.
+1. Upload a simple placeholder.jpg to Eos' file area. Can be an image of anything and named anything.
 
 2. Now, add an Image action to your tease and select that placeholder.jpg file. (Must be from files, not a gallery.)
 
@@ -46,4 +46,4 @@ And then finally:
 
 **Note:**
 
-These Image Actions should be backwards compatible with EOS.  If the tease is played in EOS, the placeholder.jpg will display.  If played in OEOS, the gif will display.
+These Image Actions should be backwards compatible with EOS.  If the tease is played in Eos, the placeholder.jpg will display.  If played in OEOS, the gif will display.
