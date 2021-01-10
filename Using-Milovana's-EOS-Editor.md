@@ -1,14 +1,14 @@
-### Accessing Milovana's EOS editor
-To create your own teases that can be played by OpenEOS, you'll need to use the [EOS editor](https://milovana.com/eos/editor) at milovana.com.  (If you need an account at Milovana, you can [request one](https://www.reddit.com/r/Milovana/comments/i9kwfy/invite_code_thread/).)
+### Accessing Milovana's Eos editor
+To create your own teases that can be played by OpenEOS, you'll need to use the [Eos editor](https://milovana.com/eos/editor) at milovana.com.  (If you need an account at Milovana, you can [request one](https://www.reddit.com/r/Milovana/comments/i9kwfy/invite_code_thread/).)
 
 The EOS editor is here:
 https://milovana.com/eos/editor
 
 **Notes:** 
-* The tease preview in Milovana's EOS editor will not work for OpenEOS teases.
+* The tease preview in Milovana's Eos editor will not work for OpenEOS teases.
 
 ### Adding OpenEOS Editor Extensions
-Thanks to help from Milovana user ["notSafeForDev"](https://milovana.com/forum/memberlist.php?mode=viewprofile&u=108026), you can extend the functionality of Milovana's EOS editor via users scripts to help make using some of OpenEOS's features a little easier.
+Thanks to help from Milovana user ["notSafeForDev"](https://milovana.com/forum/memberlist.php?mode=viewprofile&u=108026), you can extend the functionality of Milovana's Eos editor via users scripts to help make using some of OpenEOS's features a little easier.
 
 **To install the OpenEOS Editor Extensions:**
 1. You must use Chrome or Edge (Firefox may not work correctly.)
@@ -18,7 +18,7 @@ Thanks to help from Milovana user ["notSafeForDev"](https://milovana.com/forum/m
 **After installing the [OpenEOS Editor Extensions user script](https://openuserjs.org/scripts/fapnip/OpenEOS_Editor_Extensions), you will now be able to:**
 * More easily [link to animated GIFs from imgbb.com](Using-GIFs-in-OEOS-via-Image-Action) in an Image action, after first selecting a placeholder jpg image.
 * See preview of animated GIFs while editing Image actions.
-* Get click coordinates from images for use with image click events. (Just click the image preview in the EOS editor.)
+* Get click coordinates from images for use with image click events. (Just click the image preview in the Eos editor.)
 * Easily get an OpenEOS player URL for your tease from the Share via link area in the EOS editor. 
 
 **Remember to check the [user script](https://openuserjs.org/scripts/fapnip/OpenEOS_Editor_Extensions) for updates from time to time.**  To update, just install it again.
