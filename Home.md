@@ -33,9 +33,9 @@ To play your Eos teases on OEOS, for now you can use the preview player:
 
 4. **Look at the index of this Wiki, and find a subject that interests you.** 
 
-5. **Get help on [Discord](https://discord.gg/ABjFBtSYCd) or [Milovana.com](https://milovana.com/forum/viewtopic.php?f=26&t=23558)**
+5. **Check out the [EOS tutorials](https://milovana.com/forum/viewtopic.php?p=274834) for help getting started with standard Eos.**
 
-6. **Check out the [EOS tutorials](https://milovana.com/forum/viewtopic.php?p=274834) for help getting started with standard Eos.**
+6. **Get help on [Discord](https://discord.gg/ABjFBtSYCd) or [Milovana.com](https://milovana.com/forum/viewtopic.php?f=26&t=23558)**
 
 ## Contributing
 **If you'd like to see development of OEOS continue, please show your support by:**
