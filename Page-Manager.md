@@ -103,7 +103,7 @@ Gets or sets allowed css variables to control tease layout
 
 Allowed cssVars and their default values:
 * '--bubble-area-top': '0', // Top of bubble area when no image is displayed
-* '--bubble-area-image-top': '70%', // Top of bubble are, and height of non-full-height image, when image is displayed
+* '--bubble-area-image-top': '70%', // Top of bubble area, and height of non-full-height image, when image is displayed
 * '--bubble-area-left': '0',
 * '--bubble-area-right': '0',
 * '--bubble-area-bottom': '0',
