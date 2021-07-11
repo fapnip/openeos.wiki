@@ -44,3 +44,6 @@ Put the following in an EVAL Action at the point where you'd like to display you
 
 })()
 ```
+
+
+See some of the [demo teases](~-OEOS-Tease-List) for more examples.
