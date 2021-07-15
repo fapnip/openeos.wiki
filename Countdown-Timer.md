@@ -49,6 +49,15 @@ Return timer instance for given id
 ### stop()
 Cancel timer.  Do not run onTimeout or onContinue.
 
+### pause()
+Pause timer.
+
+### play()
+Resume timer.
+
+### getPaused()
+Returns true if timer is paused
+
 ### getId()
 Return id for given timer instance
 
