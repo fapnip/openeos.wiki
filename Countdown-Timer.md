@@ -36,6 +36,9 @@ Optional Function. Called when all timer loops are complete.
 ### loops
 Optional number.  Default 1. Number of loops timer will run. 
 
+### paused
+Optional boolean.  Default false. Start timer paused. 
+
 ## Constructor Methods
 
 ### Timer.getAll()
