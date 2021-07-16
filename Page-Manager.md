@@ -131,6 +131,10 @@ Loads the target page
 ### pages.end()
 Ends the current tease
 
+### pages.setEndDialogTitle(title)
+Sets the title text for the tease end dialog.
+Default title is "Thanks for playing!"
+
 ### pages.addEventListener(type, function)
 Adds a pages event listener of given type
 
