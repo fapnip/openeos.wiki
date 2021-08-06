@@ -4,7 +4,7 @@ OpenEOS (OEOS) is an open source implementation of the excellent Eos tease playe
 
 OEOS is forward looking.  Unlike standard Eos , it does not make any attempt to support legacy browsers (Internet Explorer, older versions of Safari, etc.)
 
-To create your own teases that can be played by OEOS, you'll need to use the [Eos editor](Using-Milovana's-EOS-Editor) at milovana.com.  (If you need an account at Milovana, you can [request one](https://www.reddit.com/r/Milovana/comments/i9kwfy/invite_code_thread/).)
+To create your own teases that can be played by OEOS, you'll need to use the [Eos editor](Using-Milovana's-EOS-Editor) at milovana.com.  (If you need an account at Milovana, you can [request one](https://www.reddit.com/r/Milovana/comments/oyplke/invite_code_thread/).)
 
 To play your Eos teases on OEOS, for now you can use the preview player:
 
