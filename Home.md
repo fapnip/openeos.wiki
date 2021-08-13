@@ -6,7 +6,7 @@ OEOS is forward looking.  Unlike standard Eos , it does not make any attempt to 
 
 To create your own teases that can be played by OEOS, you'll need to use the [Eos editor](Using-Milovana's-EOS-Editor) at milovana.com.  (If you need an account at Milovana, you can [request one](https://www.reddit.com/r/Milovana/comments/oyplke/invite_code_thread/).)
 
-To play your Eos teases on OEOS, for now you can use the preview player:
+To play your Eos teases on OEOS you can use the preview player:
 
 `https://oeos.art/?id=[your tease id]&key=[your tease key, if any]`
 
