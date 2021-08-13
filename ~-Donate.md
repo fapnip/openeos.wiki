@@ -16,4 +16,6 @@ BTC Address:
 **342icKThE69gJuwJGmwq6skAmmpchKaMSK**  
 
 
-_(Don't have any Bitcoin, but have a modern AMD or Nvidia Graphics card? Get something like [NiceHash](https://www.nicehash.com/) up and running and donate your mined coin to OpenEOS! It's easy!)_
+_**Don't have any Bitcoin**, but have a modern Nvidia or AMD Graphics card? Get something like [NiceHash](https://www.nicehash.com/) up and running and donate your mined coin to OpenEOS! It's easy!_
+
+_Want to mine for OpenEOS with your Nvidia GPU, but Don't want to set up a NaceHash account?  Just [install the NiceHash QuickMiner](https://www.nicehash.com/blog/post/how-to-start-mining-with-nicehash-quickminer-official-guide) and enter 342icKThE69gJuwJGmwq6skAmmpchKaMSK as your mining address._
