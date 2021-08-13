@@ -44,4 +44,4 @@ To play your Eos teases on OEOS you can use the preview player:
 * Creating teases that use it and [letting fapnip know about it at Milovana.com](https://milovana.com/forum/viewtopic.php?f=26&t=23558) or on [Discord](https://discord.gg/ABjFBtSYCd).
 * Contributing code to the project via pull requests.
 * Contributing an icon for OpenEOS and/or loading indicator animation. (The feather currently used is borrowed from feathericons.com.  License seems to allow it, but...)
-* [Help pay]()~-Donate for hosting.
+* [Help pay](~-Donate) for hosting.
