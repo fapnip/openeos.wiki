@@ -1,16 +1,16 @@
 **If you'd like to help pay for ongoing OpenEOS hosting fees, please send any amount to:**
 
-**BitCoin Cash (BCH):**  
+**Bitcoin Cash (BCH):**  
 ![](https://www.bitcoinqrcodemaker.com/api/?style=bitcoincash&address=pzkqm8wdngkret7pqwp8rhwsxxxanfeczvsg8vsfat)  
 Modern BCH Address:  
 **bitcoincash:pzkqm8wdngkret7pqwp8rhwsxxxanfeczvsg8vsfat**  
 Legacy BCH address:  
 **3HNkTd99eE2aToRAdnLMUE4zvbtshnguBG**  
-Only send BitCoin Cash (BCH) to the above, never Bitcoin (BTC)
+Only send Bitcoin Cash (BCH) to the above, never Bitcoin (BTC)
 
 Or:
 
-**BitCoin (BTC):**  
+**Bitcoin (BTC):**  
 ![](https://www.bitcoinqrcodemaker.com/api/?style=bitcoin&address=342icKThE69gJuwJGmwq6skAmmpchKaMSK)  
 BTC Address:  
 **342icKThE69gJuwJGmwq6skAmmpchKaMSK**  
