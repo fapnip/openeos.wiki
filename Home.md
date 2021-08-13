@@ -8,7 +8,7 @@ To create your own teases that can be played by OEOS, you'll need to use the [Eo
 
 To play your Eos teases on OEOS, for now you can use the preview player:
 
-`https://oeos.ml/?id=[your tease id]&key=[your tease key, if any]`
+`https://oeos.art/?id=[your tease id]&key=[your tease key, if any]`
 
 (You'll find your tease id and key in Milovana's Eos editor under the "Share" link.)
 
