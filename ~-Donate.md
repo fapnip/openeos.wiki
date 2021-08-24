@@ -5,7 +5,7 @@
 Modern BCH Address:  
 **bitcoincash:pzkqm8wdngkret7pqwp8rhwsxxxanfeczvsg8vsfat**  
 Legacy BCH address:  
-**`3HNkTd99eE2aToRAdnLMUE4zvbtshnguBG`**  
+**3HNkTd99eE2aToRAdnLMUE4zvbtshnguBG**  
 Only send Bitcoin Cash (BCH) to the above, never Bitcoin (BTC)
 
 Or:
