@@ -18,14 +18,14 @@ BTC Address:
 Or:
 
 **Ethereum (ETH):**  
-![](https://www.bitcoinqrcodemaker.com/api/?style=ethereum&amp;address=0x449794de0e8d6f51ca6fd80cefe865a323776543)  
+![](https://www.bitcoinqrcodemaker.com/api/?style=ethereum&address=0x449794de0e8d6f51ca6fd80cefe865a323776543)  
 ETH Address:  
 **0x449794de0e8d6f51ca6fd80cefe865a323776543** 
 
 Or:
 
 **Monero (XMR):**  
-![](https://www.bitcoinqrcodemaker.com/api/?style=monero&amp;address=8BWgqgK8iT8FYwCN4FdwMsVz525359A3JFUcQuGUhYRXVE9JEqtLBgQS8RcDXbx663NUxeREAS4bfhSX4TQbHpw654FzqCU)  
+![](https://www.bitcoinqrcodemaker.com/api/?style=monero&address=8BWgqgK8iT8FYwCN4FdwMsVz525359A3JFUcQuGUhYRXVE9JEqtLBgQS8RcDXbx663NUxeREAS4bfhSX4TQbHpw654FzqCU)  
 XMR Address:  
 **8BWgqgK8iT8FYwCN4FdwMsVz525359A3JFUcQuGUhYRXVE9JEqtLBgQS8RcDXbx663NUxeREAS4bfhSX4TQbHpw654FzqCU** 
 
