@@ -22,5 +22,11 @@ Or:
 ETH Address:  
 **0x449794de0e8d6f51ca6fd80cefe865a323776543** 
 
+Or:
+
+**Monero (XMR):**  
+![](https://www.bitcoinqrcodemaker.com/api/?style=monero&amp;address=8BWgqgK8iT8FYwCN4FdwMsVz525359A3JFUcQuGUhYRXVE9JEqtLBgQS8RcDXbx663NUxeREAS4bfhSX4TQbHpw654FzqCU)  
+XMR Address:  
+**8BWgqgK8iT8FYwCN4FdwMsVz525359A3JFUcQuGUhYRXVE9JEqtLBgQS8RcDXbx663NUxeREAS4bfhSX4TQbHpw654FzqCU** 
 
 _**Don't have any Bitcoin**, but have a modern Nvidia Graphics card with 6GB or more? Get something like [NiceHash](https://www.nicehash.com/blog/post/how-to-start-mining-with-nicehash-quickminer-official-guide) up and running and send some of your mined coin to the address above. It's easy!_
