@@ -3,7 +3,7 @@
 **Bitcoin Cash (BCH):**  
 ![](https://www.bitcoinqrcodemaker.com/api/?style=bitcoincash&address=pzkqm8wdngkret7pqwp8rhwsxxxanfeczvsg8vsfat)  
 Modern BCH Address:  
-**`bitcoincash:pzkqm8wdngkret7pqwp8rhwsxxxanfeczvsg8vsfat`**  
+**bitcoincash:pzkqm8wdngkret7pqwp8rhwsxxxanfeczvsg8vsfat**  
 Legacy BCH address:  
 **`3HNkTd99eE2aToRAdnLMUE4zvbtshnguBG`**  
 Only send Bitcoin Cash (BCH) to the above, never Bitcoin (BTC)
@@ -13,20 +13,20 @@ Or:
 **Bitcoin (BTC):**  
 ![](https://www.bitcoinqrcodemaker.com/api/?style=bitcoin&address=342icKThE69gJuwJGmwq6skAmmpchKaMSK)  
 BTC Address:  
-**`342icKThE69gJuwJGmwq6skAmmpchKaMSK`**  
+**342icKThE69gJuwJGmwq6skAmmpchKaMSK**  
 
 Or:
 
 **Ethereum (ETH):**  
 ![](https://www.bitcoinqrcodemaker.com/api/?style=ethereum&address=0x449794de0e8d6f51ca6fd80cefe865a323776543)  
 ETH Address:  
-**`0x449794de0e8d6f51ca6fd80cefe865a323776543`** 
+**0x449794de0e8d6f51ca6fd80cefe865a323776543** 
 
 Or:
 
 **Monero (XMR):**  
 ![](https://www.bitcoinqrcodemaker.com/api/?style=monero&address=8BWgqgK8iT8FYwCN4FdwMsVz525359A3JFUcQuGUhYRXVE9JEqtLBgQS8RcDXbx663NUxeREAS4bfhSX4TQbHpw654FzqCU)  
 XMR Address:  
-**`8BWgqgK8iT8FYwCN4FdwMsVz525359A3JFUcQuGUhYRXVE9JEqtLBgQS8RcDXbx663NUxeREAS4bfhSX4TQbHpw654FzqCU`** 
+**8BWgqgK8iT8FYwCN4FdwMsVz525359A3JFUcQuGUhYRXVE9JEqtLBgQS8RcDXbx663NUxeREAS4bfhSX4TQbHpw654FzqCU** 
 
 _**Don't have any Bitcoin**, but have a modern Nvidia Graphics card with 6GB or more? Get something like [NiceHash](https://www.nicehash.com/blog/post/how-to-start-mining-with-nicehash-quickminer-official-guide) up and running and send some of your mined coin to the address above. It's easy!_
