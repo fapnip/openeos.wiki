@@ -1,5 +1,5 @@
 **Want to help cover current OpenEOS hosting costs or enable us to move to a better host allowing more OpenEOS features?**
-**Any amount of coin you're able to send to the following would be greatly apricated:**
+**Any amount of coin you're able to send to the following would be greatly appreciated:**
 
 **Bitcoin Cash (BCH):**  
 ![](https://www.bitcoinqrcodemaker.com/api/?style=bitcoincash&address=pzkqm8wdngkret7pqwp8rhwsxxxanfeczvsg8vsfat)  
