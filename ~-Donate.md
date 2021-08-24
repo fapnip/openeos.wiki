@@ -30,4 +30,11 @@ Or:
 XMR Address:  
 **8BWgqgK8iT8FYwCN4FdwMsVz525359A3JFUcQuGUhYRXVE9JEqtLBgQS8RcDXbx663NUxeREAS4bfhSX4TQbHpw654FzqCU** 
 
+Or:
+
+**Litecoin (LTC):**  
+![](https://www.bitcoinqrcodemaker.com/api/?style=litecoin&address=MPBgbwnvFRY8VokfJMCt5Rzf18kGdxkW6K)  
+LTC Address:  
+**MPBgbwnvFRY8VokfJMCt5Rzf18kGdxkW6K** 
+
 _**Don't have any Bitcoin**, but have a modern Nvidia Graphics card with 6GB or more? Get something like [NiceHash](https://www.nicehash.com/blog/post/how-to-start-mining-with-nicehash-quickminer-official-guide) up and running and send some of your mined coin to the address above. It's easy!_
