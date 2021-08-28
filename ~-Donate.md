@@ -1,7 +1,7 @@
 **Want to help cover current OpenEOS hosting costs or enable us to move to a better host allowing more OpenEOS features?**
 **Any amount of coin you're able to send to the following would be greatly appreciated:**
 
-_**Don't have any coin**, but have a modern Nvidia Graphics card with 6GB or more? Get something like [NiceHash](https://www.nicehash.com/blog/post/how-to-start-mining-with-nicehash-quickminer-official-guide) up and running and send us some of what mine. It's easy!_
+_(Don't have any coin, but have a modern Nvidia Graphics card with 6GB or more? Get something like [NiceHash](https://www.nicehash.com/blog/post/how-to-start-mining-with-nicehash-quickminer-official-guide) up and running and send us some of what mine. It's easy!)_
 
 **Bitcoin Cash (BCH):**  
 ![](https://www.bitcoinqrcodemaker.com/api/?style=bitcoincash&address=pzkqm8wdngkret7pqwp8rhwsxxxanfeczvsg8vsfat)  
