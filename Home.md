@@ -22,7 +22,7 @@ To play your Eos teases on OEOS you can use the preview player:
 
 1. More features than standard Eos, like linking to videos and animated gifs, dynamically generating actions from scripts, adding overlays to images, etc.
 
-2. Better tease debugging.  If you add `&preview=1` to your oeos.art tease URL, you'll see more informative information on your browser's console when debugging scripting issues in your evals and conditions.
+2. Better tease debugging.  If you add `&preview=1` to your oeos.art tease URL, you'll see more information on your browser's console when debugging scripting issues in your evals and conditions.
 
 ## Getting started
 1. **Make sure you can access Milovana's [Eos editor](Using-Milovana's-EOS-Editor), then install the [OpenEOS Editor Extensions](Using-Milovana%27s-EOS-Editor#making-milovanas-eos-editor-a-little-easier-to-use-with-openeos) to help make editing OpenEOS teases a little easier.**
