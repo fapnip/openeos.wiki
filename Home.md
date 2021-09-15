@@ -18,6 +18,12 @@ To play your Eos teases on OEOS you can use the preview player:
 * OpenEOS, and this Wiki, are currently under heavy development.  Expect changes.
 * "Eos" is the property of Milovana.com. OpenEOS is not created or endorsed by Milovana.com. 
 
+## Why would I want to use OpenEOS?
+
+1. **More features than standard Eos, like linking to vidoes and animated gifs, dynamically generating actions from scripts, etc.**
+
+2. **If you add `&preview=1` to your oeos.art tease URL, you'll see more informative information on your browser's console when debugging issues in your evals and conditions.**
+
 ## Getting started
 1. **Make sure you can access Milovana's [Eos editor](Using-Milovana's-EOS-Editor), then install the [OpenEOS Editor Extensions](Using-Milovana%27s-EOS-Editor#making-milovanas-eos-editor-a-little-easier-to-use-with-openeos) to help make editing OpenEOS teases a little easier.**
 
