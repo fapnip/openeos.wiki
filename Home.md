@@ -20,7 +20,7 @@ Basically, just replace `milovana.com/webteases/showtease.php` in your Milovana 
 
 ## Why would I want to use OEOS?
 
-1. More features than standard Eos, like linking to videos and animated gifs, dynamically generating actions from scripts, adding overlays to images, etc.
+1. More features than standard Eos, like linking to videos and animated gifs, dynamically generating actions from scripts, adding overlays to images, and more.
 
 2. Better tease debugging. OEOS outputs more accurate information about scripting issues in your evals and conditions to your browser's console.  Additionally, if you append `&preview=1` to your oeos.art tease URL, you'll see even more information about what OEOS is doing behind the scenes.  (You can use `&preview=2` if you want OEOS to vomit even more information on the console.)
 
