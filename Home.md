@@ -1,6 +1,6 @@
 ## About
 
-OpenEOS (OEOS) is an open source implementation of the excellent Eos tease player from Milovana.com, with more features and greater flexibility than the original Eos player.
+OpenEOS (OEOS) is an open source implementation of the excellent Eos tease player from Milovana.com, with more features and greater flexibility than the original Eos player. ([See some of the demos for examples](../~-OEOS-Tease-List) of what OEOS can do.)
 
 To create your own teases that can be played by OEOS, you'll need to use the [Eos editor](Using-Milovana's-EOS-Editor) at milovana.com.  (If you need an account at Milovana, you can [request one](https://www.reddit.com/r/Milovana/comments/oyplke/invite_code_thread/).)
 
