@@ -22,7 +22,7 @@ Basically, just replace `milovana.com/webteases/showtease.php` in your Milovana 
 
 1. More features than standard Eos, like linking to videos and animated gifs, dynamically generating actions from scripts, adding overlays to images, etc.
 
-2. Better tease debugging. OEOS tries to give more accurate information about scripting issues in your evals and conditions.  Additionally, if you add `&preview=1` to your oeos.art tease URL, you'll see even more information about what OEOS is doing behind the scenes.  (You can use `&preview=2` if you want to see OEOS vomit even more information on the console.)
+2. Better tease debugging. OEOS tries to give more accurate information about scripting issues in your evals and conditions.  Additionally, if you add `&preview=1` to your oeos.art tease URL, you'll see even more information about what OEOS is doing behind the scenes.  (You can use `&preview=2` if you want OEOS to vomit even more information on the console.)
 
 ## Getting started
 1. **Make sure you can access Milovana's [Eos editor](Using-Milovana's-EOS-Editor), then install the [OpenEOS Editor Extensions](Using-Milovana%27s-EOS-Editor#making-milovanas-eos-editor-a-little-easier-to-use-with-openeos) to help make editing OpenEOS teases a little easier.**
