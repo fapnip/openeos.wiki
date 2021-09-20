@@ -10,7 +10,7 @@ To play your Eos teases on OEOS you can use the public OEOS player:
 
 Basically, just replace `milovana.com/webteases/showtease.php` in your Milovana tease URL with `oeos.art` to make it an OEOS URL.  Your tease script will then be loaded from Milovana and played on the OEOS player.
 
-(If unpublished, you'll find your Milovana tease URL in Milovana's Eos editor under the "Share" link.  If published, it's the URL in the address bar of your browser when playing the published tease.)
+(If unpublished, you'll find your Milovana tease URL in Milovana's Eos editor under the "Share" ![](https://i.ibb.co/7nspyZS/share.png) link.  If published, it's the URL in the address bar of your browser when playing the published tease.)
 
 **Notes:** 
 * The tease preview in Milovana's Eos editor will not work for OpenEOS teases.
