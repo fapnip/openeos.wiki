@@ -12,7 +12,7 @@ Because Eos has no native support for videos, OEOS allows you to hack them in to
 
 3. Add an Audio:play action to your tease and select the placeholder.mp3.
 
-4.  In the "OEOS Video URL:" text area, enter the URL for your redgif or gfycat mp4 video.
+4.  In the "OpenEOS video URL:" text area, enter the URL for your redgif or gfycat mp4 video.
 
 **To create a link to a video, long-hand method:**
 
