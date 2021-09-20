@@ -25,5 +25,6 @@ Thanks to help from Milovana user ["notSafeForDev"](https://milovana.com/forum/m
 * See preview of videos while editing Audio actions with Video links.
 * Get click coordinates from images for use with image click events. (Just click the image preview in the Eos editor.)
 * Easily get an OpenEOS player URL for your tease from the Share via link area in the EOS editor. 
+* Easily open an OpenEOS Preview player tab for debugging from the Eos editor preview area. 
 
 **Remember to check the [user script](https://openuserjs.org/scripts/fapnip/OpenEOS_Editor_Extensions) for updates from time to time.**  To update, just install it again.
