@@ -6,7 +6,7 @@ To use GIF, WEBP, or any other non-jpeg image format in OEOS, you'll need to upl
 
 1. Install the [Eos Editor Extension](Using-Milovana's-EOS-Editor#adding-openeos-editor-extensions).
 
-2. Upload a simple placeholder.jpg to Eos' file area. Can be an image of anything and named anything, but must in in Files, not a gallery.
+2. Upload a simple placeholder.jpg to Eos' file area. Can be an image of anything and named anything, but must be in Files, not a gallery.
 
 3. Add an Image action to your tease and select the placeholder.jpg.
 
