@@ -57,6 +57,6 @@ And then finally:
 
 **Notes:**  
 
-* If using an `oeos-video` in an Eos audio action, the audio action's `"Continue across pages"` switch takes on a different meaning in OEOS.  If on, the video will play asynchronously, moving on to the next action as soon as the video starts.  If off, the video will display synchronously, moving on to the next action after the video completes.
+* ~~If using an `oeos-video` in an Eos audio action, the audio action's `"Continue across pages"` switch takes on a different meaning in OEOS.  If on, the video will play asynchronously, moving on to the next action as soon as the video starts.  If off, the video will display synchronously, moving on to the next action after the video completes.~~
 
 * OEOS hides all controls for video playing.  The tease script is responsible for controlling volume/pause/play/seek of the video.
