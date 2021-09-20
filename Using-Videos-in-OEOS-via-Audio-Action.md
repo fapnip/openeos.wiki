@@ -4,7 +4,17 @@ To use short (up to 60 second) videos, you'll need to upload them to https://www
 
 Because Eos has no native support for videos, OEOS allows you to hack them in to an Eos Audio Action's locator string, or link to them directly in script using [`new Video(...)`](Video)
 
-**To create a link to a video:**
+**To create a link to a video, easy method:**
+
+1. Install the [Eos Editor Extension](Using-Milovana's-EOS-Editor#adding-openeos-editor-extensions).
+
+2. Upload a simple placeholder.mp3 to Eos' file area. Can be a sound of anything and named anything.
+
+3. Add an Audio:play action to your tease and select the placeholder.mp3.
+
+4.  In the "OEOS Video URL:" text area, enter the URL for your redgif or gfycat mp4 video.
+
+**To create a link to a video, long-hand method:**
 
 1. Upload a simple placeholder.mp3 to Eos' file area. Can be a sound of anything and named anything.
 
