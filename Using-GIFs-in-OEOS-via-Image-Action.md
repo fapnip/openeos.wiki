@@ -10,7 +10,7 @@ To use GIF, WEBP, or any other non-jpeg image format in OEOS, you'll need to upl
 
 3. Add an Image action to your tease and select the placeholder.jpg.
 
-4. In the "OpenEOS gif URL:" text area, enter the URL for your image.
+4. In the "OpenEOS gif URL:" text area, enter your imgbb URL.
 
 **To create a link to a non JPEG in Eos, long-hand:**
 
