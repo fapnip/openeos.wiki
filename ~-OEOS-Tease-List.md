@@ -10,5 +10,5 @@
 * [Audio Sync Demo](https://oeos.art/?id=48143) by fapnip  (NSFW) [Tease Script](https://milovana.com/webteases/geteosscript.php?id=48143&key=a9dc01292d)
 
 ### Full Games
-* [The Fortune Teller](https://oeos.art/id=51036) by [Darigaaz](https://milovana.com/webteases/?author=108311) (NSFW)
+* [The Fortune Teller](https://oeos.art/?id=51036) by [Darigaaz](https://milovana.com/webteases/?author=108311) (NSFW)
 
