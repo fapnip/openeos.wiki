@@ -1,3 +1,9 @@
+You're actually interested in helping?  HA!
+
+Don't bother.  Due to lack of interest, I'm not planning any future for OpenEOS.
+
+<details>
+  <summary>Archived donate info that resulted in no donations:</summary>
 **Want to help cover current OpenEOS hosting costs or enable us to move to a better host allowing more OpenEOS features?**
 **Any amount of coin you're able to send to the following would be greatly appreciated:**
 
@@ -38,4 +44,4 @@ Or:
 ![](https://www.bitcoinqrcodemaker.com/api/?style=litecoin&address=MPBgbwnvFRY8VokfJMCt5Rzf18kGdxkW6K)  
 LTC Address:  
 **MPBgbwnvFRY8VokfJMCt5Rzf18kGdxkW6K** 
-
+</details>
