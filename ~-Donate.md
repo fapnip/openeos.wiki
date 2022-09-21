@@ -1,6 +1,6 @@
-You're actually interested in helping?  HA!
+You're actually interested in helping?  HA!  That's hilarious!
 
-Don't bother.  Due to lack of interest, I'm not planning any future for OpenEOS.
+Don't worry your pretty little head.  Due to lack of interest, I'm not planning any future for OpenEOS.
 
 <details>
   <summary>Archived donate info that resulted in no donations:</summary>
